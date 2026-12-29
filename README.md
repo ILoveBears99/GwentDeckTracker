@@ -18,5 +18,7 @@ Application can only edit 1 deck at a time so you will be needing to do a lot of
 Can press ESC to stop editing a text box  
 While focusing a text box you can delete it by pressing DELETE  
 You can use up and down arrow keys to navigate them
-You can press ENTER to stop editing the text box for cards like Svalblod as I mentioned above  
-
+You can press ENTER to stop editing the text box for cards like Svalblod as I mentioned above
+6. Updating  
+You will need to update the trueDB.txt every season because of the Balanced Council  
+I will also be uploading the update trueDB.txt here each month for you to copy
