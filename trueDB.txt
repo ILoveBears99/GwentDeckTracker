@@ -1,0 +1,1261 @@
+Congregate	19	SY	Leader	None	0	0	None	5194
+Blood Scent	18	MO	Leader	None	0	0	None	5165
+Invigorate	18	ST	Leader	None	0	0	None	5179
+Mahakam Forge	18	ST	Leader	None	0	0	None	2282
+Melitele	18	NR	Unit	Gold	1	0	Legendary	4175
+Tainted Ale	18	NU	Artifact	Gold	0	0	Epic	1472
+Temple of Melitele: Congregation	18	NR	Artifact	Gold	0	0	Legendary	4176
+Battle Trance	17	SK	Leader	None	0	0	None	5186
+Call of Harmony	17	ST	Leader	None	0	0	None	5183
+Double Cross	17	NG	Leader	None	0	0	None	5171
+Royal Inspiration	17	NR	Leader	None	0	0	None	5173
+Stockpile	17	NR	Leader	None	0	0	None	5176
+Uprising	17	NR	Leader	None	0	0	None	2285
+Blaze of Glory	16	SK	Leader	None	0	0	None	2283
+Blood Money	16	SY	Leader	None	0	0	None	5190
+Carapace	16	MO	Leader	None	0	0	None	5160
+Deadeye Ambush	16	ST	Leader	None	0	0	None	5182
+Force of Nature	16	MO	Leader	None	0	0	None	5161
+Hidden Cache	16	SY	Leader	None	0	0	None	2286
+Imperial Formation	16	NG	Leader	None	0	0	None	5167
+Jackpot	16	SY	Leader	None	0	0	None	5191
+Onslaught	16	SK	Leader	None	0	0	None	5184
+Overwhelming Hunger	16	MO	Leader	None	0	0	None	2284
+Pirate's Cove	16	SY	Leader	None	0	0	None	5195
+Rage of the Sea	16	SK	Leader	None	0	0	None	5187
+Reckless Flurry	16	SK	Leader	None	0	0	None	5185
+Renfri	16	NU	Unit	Gold	1	0	Legendary	3817
+Tactical Decision	16	NG	Leader	None	0	0	None	5168
+Toussaintois Hospitality	16	NG	Leader	None	0	0	None	5169
+Ursine Ritual	16	SK	Leader	None	0	0	None	5189
+Arachas Swarm	15	MO	Leader	None	0	0	None	5163
+Damsel in Distress	15	NR	Artifact	Gold	0	0	Legendary	3804
+Enslave	15	NG	Leader	None	0	0	None	5170
+Fruits of Ysgith	15	MO	Leader	None	0	0	None	5164
+Guerilla Tactics	15	ST	Leader	None	0	0	None	5178
+Imposter	15	NG	Leader	None	0	0	None	2281
+Imprisonment	15	NG	Leader	None	0	0	None	5166
+In Search of Forgotten Treasures	15	SY	Artifact	Gold	0	0	Legendary	3813
+Inspired Zeal	15	NR	Leader	None	0	0	None	5172
+King Chrum	15	MO	Unit	Gold	1	0	Legendary	5605
+Lined Pockets	15	SY	Leader	None	0	0	None	5192
+Mobilization	15	NR	Leader	None	0	0	None	5174
+Mysteries of Loc Feainn	15	ST	Artifact	Gold	0	0	Legendary	3800
+Nature's Gift	15	ST	Leader	None	0	0	None	5180
+Off the Books	15	SY	Leader	None	0	0	None	5193
+Patricidal Fury	15	SK	Leader	None	0	0	None	5188
+Pincer Maneuver	15	NR	Leader	None	0	0	None	5177
+Shieldwall	15	NR	Leader	None	0	0	None	5175
+The Eternal Eclipse	15	NG	Artifact	Gold	0	0	Legendary	3792
+The Heist	15	ST	Special	Gold	0	0	Epic	5560
+Torres var Emreis: Founder	15	NG	Unit	Gold	1	0	Legendary	4171
+Tyr: Slayer of Yngvar	15	SK	Unit	Gold	8	0	Legendary	1364
+Viy	15	MO	Unit	Gold	8	0	Legendary	2316
+White Frost	15	MO	Leader	None	0	0	None	5162
+Ale of the Ancestors	14	NU	Artifact	Gold	0	0	Legendary	1478
+Ard Feainn	14	NG	Artifact	Gold	0	0	Legendary	4170
+Dagon: Promised	14	MO	Unit	Gold	8	0	Legendary	1129
+Dana Meadbh: Provider	14	ST	Unit	Gold	5	0	Legendary	4173
+Endless Voyage	14	SK	Artifact	Gold	0	0	Legendary	3796
+Fucusya	14	SK	Unit	Gold	4	0	Legendary	3383
+Golden Nekker	14	NU	Special	Gold	0	0	Legendary	4018
+Hjalmar: Seawolf	14	SK	Unit	Gold	10	0	Legendary	5587
+King Demavend III	14	NR	Unit	Gold	4	0	Legendary	1375
+Kraken	14	SK	Unit	Gold	3	0	Legendary	4219
+Lara Dorren	14	MO	Unit	Gold	3	0	Legendary	5624
+Madam Marquise Serenity	14	SY	Unit	Gold	2	0	Legendary	5627
+Precision Strike	14	ST	Leader	None	0	0	None	5181
+Saint Gregory: Justicar	14	SY	Unit	Gold	5	0	Legendary	4178
+Saskia: Commander	14	ST	Unit	Gold	4	0	Legendary	3819
+Siege	14	NR	Artifact	Gold	0	0	Legendary	2000
+Simlas Finn aep Dabairr	14	ST	Unit	Gold	1	0	Legendary	3362
+Tatterwing	14	SY MO	Unit	Gold	1	0	Legendary	1837
+The Manor's Dark Secret	14	MO	Artifact	Gold	0	0	Legendary	3809
+Triss: Meteor Shower	14	NU	Unit	Gold	3	0	Legendary	2064
+Admiral Rompally	13	NG	Unit	Gold	4	0	Legendary	5582
+Artaud Terranova	13	NG	Unit	Gold	4	0	Legendary	3356
+Aucwenn	13	ST	Unit	Gold	4	0	Legendary	4069
+Baccala	13	NG	Artifact	Gold	0	0	Legendary	5581
+Battle Stations!	13	NG	Special	Gold	0	0	Epic	5584
+Beauclair	13	NG	Artifact	Gold	0	0	Legendary	4061
+Cleaver	13	SY	Unit	Gold	1	0	Legendary	1866
+Emhyr var Emreis	13	NG	Unit	Gold	3	2	Legendary	1282
+Feign Death	13	ST	Artifact	Gold	0	0	Legendary	1972
+Haunt	13	MO	Artifact	Gold	0	0	Legendary	2010
+Hive Mind	13	MO	Special	Gold	0	0	Legendary	5567
+In Gedyneith's Shadow	13	SK	Artifact	Gold	0	0	Legendary	1984
+Kaer Trolde	13	SK	Artifact	Gold	0	0	Legendary	5590
+King Henselt	13	NR	Unit	Gold	3	1	Legendary	1072
+King of Beggars	13	SY	Unit	Gold	1	0	Legendary	1895
+Lippy Gudmund	13	SK	Unit	Gold	3	0	Legendary	1525
+Mammuna	13	MO	Unit	Gold	2	0	Epic	1820
+Masquerade Ball	13	NG	Artifact	Gold	0	0	Legendary	1993
+Morvudd	13	MO	Unit	Gold	1	0	Epic	1142
+Novigrad	13	SY	Artifact	Gold	0	0	Legendary	5626
+Ocvist	13	NU	Unit	Gold	6	0	Epic	1025
+Otkell	13	SK	Unit	Gold	1	0	Legendary	5618
+Ragh Nar Roog	13	NU	Artifact	Gold	0	0	Legendary	1040
+Ravanen Kimbolt	13	NR	Unit	Gold	5	0	Legendary	5599
+Riordain	13	ST	Unit	Gold	3	0	Legendary	5594
+Schirru	13	ST	Unit	Gold	3	0	Legendary	1195
+She Who Knows	13	MO	Unit	Gold	11	0	Legendary	2050
+Sigi Reuven: Mastermind	13	SY	Unit	Gold	3	0	Legendary	4080
+Svalblod	13	SK	Unit	Gold	6	0	Legendary	1665
+The Acherontia	13	SY	Unit	Gold	4	0	Legendary	5611
+The Brute	13	SY	Unit	Gold	6	0	Legendary	3395
+Villentretenmerth	13	NU	Unit	Gold	6	0	Legendary	1013
+Witches' Sabbath	13	MO	Special	Gold	0	0	Epic	3393
+Zoltan: Warrior	13	ST	Unit	Gold	3	0	Legendary	1919
+Allgod	12	NU	Unit	Gold	4	0	Legendary	2247
+Amphibious Assault	12	NR	Special	Gold	0	0	Legendary	2221
+Auberon: King	12	MO	Unit	Gold	4	0	Legendary	2185
+Boholt	12	NR	Unit	Gold	2	1	Legendary	4074
+Chapter of Wizards	12	NR	Artifact	Gold	0	0	Legendary	3389
+Cyrus Engelkind Hemmelfart	12	SY	Unit	Gold	2	1	Legendary	1759
+Draug	12	NR	Unit	Gold	7	0	Legendary	1130
+Eist Tuirseach	12	SK	Unit	Gold	3	0	Legendary	1363
+Filavandrel aen Fidhail	12	ST	Unit	Gold	5	0	Legendary	1378
+Harald an Craite	12	SK	Unit	Gold	5	0	Legendary	2232
+Henry var Attre	12	NG	Unit	Gold	6	0	Legendary	1471
+Ivar Evil-Eye	12	NG	Unit	Gold	2	0	Legendary	2305
+Jacques: Miracle Child	12	SY	Unit	Gold	2	0	Legendary	2197
+Jan Calveit	12	NG	Unit	Gold	9	0	Legendary	1284
+Keira Metz	12	NR	Unit	Gold	6	0	Legendary	1080
+Keltullis	12	MO	Unit	Gold	9	0	Legendary	1536
+King Foltest	12	NR	Unit	Gold	4	0	Legendary	1070
+Magic Compass	12	SK	Special	Gold	0	0	Epic	3941
+Myrgtabrakke	12	NU	Unit	Gold	4	0	Epic	1024
+One Night at the Passiflora	12	SY	Artifact	Gold	0	0	Legendary	1996
+Oneiromancy	12	NU	Special	Gold	0	0	Legendary	1852
+Regis: Reborn	12	MO	Unit	Gold	1	0	Legendary	3844
+Renew	12	NU	Special	Gold	0	0	Legendary	1064
+Rience	12	NG	Unit	Gold	6	0	Legendary	1369
+Shupe's Day Off	12	NU	Special	Gold	0	0	Legendary	1484
+Sigvald	12	SK	Unit	Gold	7	0	Epic	1671
+Sove	12	SK	Unit	Gold	10	0	Legendary	4065
+Stefan Skellen	12	NG	Unit	Gold	4	0	Legendary	1290
+Sunset Wanderers	12	NU	Unit	Gold	1	0	Legendary	2280
+Telianyn aep Collen	12	ST	Unit	Gold	6	0	Legendary	5559
+The Great Oak	12	ST	Unit	Gold	10	0	Legendary	1362
+The Witchfinder	12	SY	Unit	Gold	7	0	Legendary	3348
+Tibor Eggebracht	12	NG	Unit	Gold	15	0	Legendary	1291
+Tir na Lia	12	MO	Artifact	Gold	0	0	Legendary	4076
+War Council	12	NG	Artifact	Gold	0	0	Epic	1934
+Yaga	12	MO	Unit	Gold	2	0	Legendary	1815
+Aerondight	11	NU	Special	Gold	0	0	Legendary	3932
+Angus Bri Cri	11	ST	Unit	Gold	4	0	Legendary	5593
+Ardal aep Dahy	11	NG	Unit	Gold	8	0	Legendary	1532
+Blood Eagle	11	SK	Special	Gold	0	0	Legendary	2236
+Bloody Mistress	11	MO	Unit	Gold	7	0	Legendary	3371
+Brewess: Ritual	11	MO	Unit	Gold	3	0	Legendary	1465
+Brouver Hoog	11	ST	Unit	Gold	6	0	Legendary	1187
+Captain Yago	11	SY	Unit	Gold	3	0	Legendary	5612
+Cave Troll	11	MO	Unit	Gold	7	4	Legendary	1924
+Covenant of Steel	11	SK	Unit	Gold	7	2	Legendary	1937
+Crach an Craite	11	SK	Unit	Gold	7	0	Legendary	1231
+Damien de la Tour	11	NG	Unit	Gold	7	0	Legendary	1704
+Dandelion: Poet	11	NU	Unit	Gold	6	0	Legendary	1647
+Donimir of Troy	11	NR	Unit	Gold	7	2	Legendary	1794
+Eithne: Young Queen	11	ST	Unit	Gold	5	0	Legendary	2205
+Falibor	11	NR	Unit	Gold	5	0	Legendary	1000
+Ffion var Gaernel	11	NG	Unit	Gold	1	2	Legendary	1935
+Figgis Merluzzo	11	ST	Unit	Gold	7	2	Legendary	1922
+Forest Protector	11	ST	Unit	Gold	6	0	Legendary	2208
+Fulmar	11	SK	Unit	Gold	7	0	Legendary	1854
+Garrison	11	NU	Artifact	Gold	0	0	Epic	1517
+Geralt: Professional	11	NU	Unit	Gold	3	0	Legendary	1641
+Gerhart of Aelle	11	NR	Unit	Gold	7	0	Legendary	2030
+Girdle of Giant Strength	11	MO	Special	Gold	0	0	Epic	5608
+Hanmarvyn's Blue Dream	11	NU	Special	Gold	0	0	Legendary	1382
+Ihuarraquax	11	NU	Unit	Gold	1	0	Legendary	1354
+Joachim de Wett	11	NG	Unit	Gold	3	0	Epic	1303
+Madoc	11	NU	Unit	Gold	3	0	Legendary	1813
+Mahakam Pass	11	ST	Artifact	Gold	0	0	Legendary	5620
+Milva: Sharpshooter	11	ST	Unit	Gold	3	0	Legendary	3822
+Mourntart	11	MO	Unit	Gold	1	0	Epic	1139
+Mutagenerator	11	NR	Artifact	Gold	0	0	Epic	3945
+Portal	11	NU	Artifact	Gold	0	0	Epic	1687
+Princess Adda	11	NR	Unit	Gold	5	0	Legendary	1366
+Professor	11	SY	Unit	Gold	6	0	Legendary	1816
+Quarixis	11	ST	Unit	Gold	5	0	Legendary	4174
+Rainfarn of Attre	11	NG	Unit	Gold	2	0	Epic	1337
+Regis	11	NU	Unit	Gold	3	0	Legendary	1010
+Regis: Bloodlust	11	NU	Unit	Gold	17	0	Legendary	1695
+Saesenthessis: Blaze	11	NU	Unit	Gold	1	0	Legendary	1360
+Sandstorm	11	NU	Special	Bronze	0	0	Common	1686
+Saskia	11	ST	Unit	Gold	6	0	Legendary	1461
+Scorch	11	NU	Special	Gold	0	0	Epic	1058
+Sigismund Dijkstra	11	NR	Unit	Gold	4	0	Legendary	1077
+Sihil	11	NU	Special	Gold	0	0	Legendary	1619
+The Mushy Truffle	11	NU	Artifact	Gold	0	0	Legendary	3399
+Tugo the Elder	11	MO	Unit	Gold	9	0	Legendary	5606
+Unseen Elder	11	MO	Unit	Gold	7	0	Legendary	1358
+Usurper: Officer	11	NG	Unit	Gold	5	0	Legendary	2070
+Vattier de Rideaux	11	NG	Unit	Gold	3	0	Legendary	1287
+Vernossiel	11	ST	Unit	Gold	5	0	Legendary	1990
+Vilgefortz: Renegade	11	NG	Unit	Gold	7	0	Legendary	3379
+Viraxas: Prince	11	NR	Unit	Gold	5	0	Legendary	2217
+Yennefer: Illusionist	11	NU	Unit	Gold	4	0	Legendary	1814
+Affan Hillergrand	10	NG	Unit	Gold	4	1	Legendary	1932
+Angouleme	10	NU	Unit	Gold	3	0	Legendary	1708
+Arachas Queen	10	MO	Unit	Gold	5	0	Legendary	1639
+Artis	10	SK	Unit	Gold	5	0	Legendary	1668
+Azar Javed	10	SY	Unit	Gold	4	0	Legendary	1752
+Braathens	10	NG	Unit	Gold	3	0	Legendary	2073
+Casimir Bassi	10	SY	Unit	Gold	5	0	Legendary	5571
+Cerys an Craite	10	SK	Unit	Gold	4	0	Legendary	1460
+Ciri: Dash	10	NU	Unit	Gold	6	0	Legendary	1016
+Colossal Ifrit	10	NU	Unit	Gold	4	0	Epic	1147
+Count Reuven's Treasure	10	SY	Artifact	Gold	0	0	Legendary	4179
+Dandelion: Vainglory	10	NU	Unit	Gold	5	0	Legendary	1645
+Dettlaff van der Eretein	10	MO	Unit	Gold	7	0	Legendary	1367
+Dettlaff: Higher Vampire	10	MO	Unit	Gold	6	0	Legendary	1372
+Dracoturtle	10	SK	Unit	Gold	6	6	Legendary	1917
+Eltibald	10	NU	Unit	Gold	7	0	Legendary	2062
+Enraged Ifrit	10	NU	Unit	Gold	5	0	Epic	1177
+Erland of Larvik	10	NR	Unit	Gold	4	0	Legendary	2355
+Eskel: Pathfinder	10	NU	Unit	Gold	3	0	Legendary	1475
+Flotsam	10	NR	Artifact	Gold	0	0	Epic	5602
+Geralt of Rivia	10	NU	Unit	Gold	3	0	Legendary	1009
+Geralt: Igni	10	NU	Unit	Gold	3	0	Legendary	1008
+Geralt: Yrden	10	NU	Unit	Gold	3	0	Legendary	1577
+Gezras of Leyda	10	ST	Unit	Gold	5	0	Legendary	2335
+Igor the Hook	10	SY	Unit	Gold	6	0	Legendary	1841
+Iorveth's Gambit	10	ST	Special	Gold	0	0	Legendary	1606
+Kikimore Queen	10	MO	Unit	Gold	4	3	Legendary	1913
+King Bran	10	SK	Unit	Gold	5	0	Legendary	1230
+King Radovid V	10	NR	Unit	Gold	5	0	Legendary	1071
+Kolgrim	10	NG	Unit	Gold	1	0	Epic	2306
+Korathi Heatwave	10	NU	Special	Gold	0	0	Legendary	1330
+Koshchey	10	MO	Unit	Gold	4	2	Legendary	2315
+Lambert: Swordmaster	10	NU	Unit	Gold	6	0	Legendary	1474
+Leo Bonhart	10	NG	Unit	Gold	3	0	Legendary	1336
+Letho: Kingslayer	10	NG	Unit	Gold	4	0	Legendary	1605
+Lilit's Omen	10	MO	Special	Gold	0	0	Legendary	4177
+Living Armor	10	NU	Unit	Gold	1	10	Legendary	1928
+Munro Bruys	10	ST	Unit	Gold	6	0	Legendary	1921
+Old Speartip	10	MO	Unit	Gold	12	0	Legendary	1181
+Phoenix	10	NU	Unit	Gold	5	0	Legendary	1595
+Prince Anseis	10	NR	Unit	Gold	4	0	Legendary	1766
+Queen Adalia	10	NR	Unit	Gold	3	0	Legendary	1707
+Radovid: Judgment	10	NR	Unit	Gold	4	0	Legendary	5623
+Raffard's Vengeance	10	NR	Unit	Gold	4	0	Epic	3390
+Ramon Tyrconnel	10	NG	Unit	Gold	4	2	Legendary	1933
+Regis: Higher Vampire	10	NU	Unit	Gold	4	0	Legendary	1011
+Roche: Merciless	10	NR	Unit	Gold	4	0	Legendary	1648
+Runemage	10	NU	Unit	Gold	4	0	Legendary	3938
+Shani	10	NR	Unit	Gold	5	0	Legendary	1078
+Sukrus	10	SY SK	Unit	Gold	6	0	Legendary	1887
+Syanna	10	NU	Unit	Gold	5	0	Legendary	1368
+The Catriona	10	NG	Unit	Gold	6	0	Epic	5583
+The Scoundrel	10	SY	Unit	Gold	12	0	Legendary	3373
+Tyrggvi Tuirseach	10	SK	Unit	Gold	6	0	Legendary	2235
+Vernon Roche	10	NR	Unit	Gold	1	0	Legendary	1074
+Vigo's Muzzle	10	NU	Special	Gold	0	0	Legendary	1469
+Vincent van Moorlehem	10	NG	Unit	Gold	4	0	Legendary	1992
+Whoreson Junior	10	SY	Unit	Gold	4	0	Legendary	1836
+Wild Boar of the Sea	10	SK	Unit	Gold	5	0	Legendary	1239
+Yghern	10	MO	Unit	Gold	15	0	Legendary	1927
+Yustianna an Craite	10	SK	Unit	Gold	6	1	Epic	5588
+Abduction	9	NG	Special	Gold	0	0	Legendary	4215
+Adda: Striga	9	MO	Unit	Gold	8	0	Epic	1376
+Aglais	9	ST	Unit	Gold	4	0	Legendary	1193
+Aguara: True Form	9	NU	Unit	Gold	2	0	Legendary	1359
+Alzur	9	NU	Unit	Gold	5	0	Legendary	2365
+Arnaghad	9	SK	Unit	Gold	8	2	Legendary	2345
+Artorius Vigo	9	NG	Unit	Gold	2	0	Epic	1682
+Avallac'h	9	NU	Unit	Gold	6	0	Legendary	1134
+Bincy Blumerholdt	9	SY	Unit	Gold	4	0	Epic	1885
+Bloody Baron	9	NR	Unit	Gold	6	0	Legendary	1073
+Bribery	9	NG	Special	Gold	0	0	Legendary	1327
+Cahir Dyffryn	9	NG	Unit	Gold	7	0	Legendary	1288
+Call of the Forest	9	ST	Special	Gold	0	0	Legendary	1650
+Caranthir Ar-Feiniel	9	MO	Unit	Gold	4	0	Legendary	1133
+Caranthir: Golden Child	9	MO	Unit	Gold	1	0	Epic	4077
+Caravan Guard	9	NU	Unit	Bronze	1	0	Rare	2032
+Carlo Varese	9	NU	Unit	Gold	3	0	Epic	1095
+Cerys: Fearless	9	SK	Unit	Gold	3	0	Legendary	1649
+Chironex	9	NU	Unit	Gold	4	0	Legendary	1036
+Ciri	9	NU	Unit	Gold	6	0	Legendary	1007
+Ciri: Nova	9	NU	Unit	Gold	8	0	Legendary	1615
+Collusion	9	SY	Special	Gold	0	0	Legendary	1995
+Conjurer's Candle	9	SY	Artifact	Gold	0	0	Epic	3949
+Coup de Grace	9	NG	Special	Gold	0	0	Legendary	2074
+Crimson Curse	9	MO	Special	Gold	0	0	Legendary	1835
+Crowmother	9	SK	Unit	Gold	4	0	Legendary	1985
+Curse of Corruption	9	NU	Special	Gold	0	0	Epic	1696
+Dagur Two Blades	9	SK	Unit	Gold	4	0	Epic	1504
+Dandelion	9	NR	Unit	Gold	5	0	Legendary	1081
+Dies Irae	9	SY	Special	Gold	0	0	Legendary	2200
+Dire Bear	9	SK	Unit	Gold	7	0	Legendary	2347
+Eldain	9	ST	Unit	Gold	4	0	Legendary	1505
+Eredin Breacc Glas	9	MO	Unit	Gold	7	0	Legendary	1127
+Ethereal	9	NU	Unit	Gold	5	0	Epic	2245
+Fallen Rayla	9	SY	Unit	Gold	5	0	Legendary	2327
+Francesca Findabair	9	ST	Unit	Gold	6	0	Legendary	1185
+Free Company	9	NU	Unit	Gold	6	0	Epic	1803
+Freixenet	9	ST	Unit	Gold	6	0	Epic	2210
+Gabor Zigrin	9	ST	Unit	Gold	6	0	Legendary	1477
+Gascon: Iron Falcon	9	NU	Unit	Gold	4	3	Legendary	1925
+Gaunter O'Dimm	9	NU	Unit	Gold	6	0	Legendary	1152
+Geralt: Axii	9	NU	Unit	Gold	3	2	Legendary	1916
+Geralt: Quen	9	NU	Unit	Gold	1	0	Legendary	2369
+Germain Piquant	9	NU	Unit	Gold	5	0	Epic	1522
+Gimpy Gerwin	9	NU	Unit	Gold	6	1	Epic	1688
+Glustyworp	9	MO	Unit	Gold	6	0	Epic	1501
+Graden	9	SY	Unit	Gold	3	0	Epic	1760
+Grand Inquisitor Helveed	9	SY	Unit	Gold	6	0	Legendary	1861
+Gregoire de Gorgon	9	NU	Unit	Gold	4	0	Epic	1675
+Hefty Helge	9	NG	Unit	Gold	4	0	Epic	1345
+Hemdall	9	SK	Unit	Gold	8	0	Legendary	1276
+Hen Gaidth Sword	9	NU	Special	Gold	0	0	Legendary	1702
+Heulyn	9	SK	Unit	Gold	8	0	Legendary	5619
+Hjalmar an Craite	9	SK	Unit	Gold	2	0	Legendary	1233
+Idr	9	MO	Unit	Gold	7	0	Epic	2317
+Ignatius Hale	9	SY	Unit	Gold	17	0	Epic	2055
+Ildiko	9	NR	Unit	Gold	6	0	Legendary	2223
+Iorveth	9	ST	Unit	Gold	6	0	Legendary	1190
+Iris von Everec	9	NU	Unit	Gold	1	0	Epic	1034
+Ivo of Belhaven	9	NU	Unit	Gold	1	0	Epic	1578
+Jotunn	9	MO	Unit	Gold	1	0	Epic	1463
+Kambi	9	SK	Unit	Gold	5	0	Legendary	1235
+Katakan	9	MO	Unit	Gold	6	0	Epic	1157
+Kelpie	9	SK	Unit	Gold	4	0	Epic	5556
+Land of a Thousand Fables	9	NU	Artifact	Gold	0	0	Legendary	1701
+Lord Riptide	9	MO	Unit	Gold	9	2	Epic	5607
+Madame Luiza	9	SY	Unit	Gold	6	0	Legendary	1898
+Maraal	9	NU	Unit	Gold	5	0	Legendary	2003
+Master Mirror	9	NU	Unit	Gold	7	0	Legendary	2229
+Matta Hu'uri	9	NU	Unit	Gold	6	0	Legendary	2004
+Melusine	9	SK	Unit	Gold	7	0	Legendary	3360
+Morkvarg: Heart of Terror	9	SK	Unit	Gold	5	1	Legendary	1938
+Naval Supremacy	9	SK	Special	Gold	0	0	Epic	5589
+Necromancer's Tome	9	MO	Artifact	Gold	0	0	Epic	3947
+Nenneke	9	NR	Unit	Gold	2	0	Epic	1092
+Novigradian Justice	9	SY ST	Special	Gold	0	0	Legendary	1872
+Olaf	9	SK	Unit	Gold	10	0	Legendary	1406
+Olgierd: Immortal	9	NU	Unit	Gold	10	0	Legendary	1785
+Orianna	9	MO	Unit	Gold	4	0	Legendary	1393
+Ornate Censer	9	NU	Special	Gold	0	0	Epic	3936
+Philippa Eilhart	9	SY	Unit	Gold	2	0	Legendary	1377
+Philippa: Blind Fury	9	NR	Unit	Gold	1	0	Legendary	1076
+Philippe van Moorlehem	9	NG	Unit	Gold	5	0	Epic	1973
+Plague Maiden	9	MO	Unit	Gold	7	0	Legendary	1387
+Primordial D'ao	9	NU	Unit	Gold	9	0	Epic	1150
+Queen Meve	9	NR	Unit	Gold	7	2	Legendary	1566
+Radeyah	9	NU	Unit	Gold	7	0	Legendary	2002
+Ring of Favor	9	NU	Special	Gold	0	0	Epic	3935
+Roach	9	NU	Unit	Gold	4	0	Epic	1029
+Rosa and Edna var Attre	9	NG	Unit	Gold	6	0	Legendary	5617
+Royal Decree	9	NU	Special	Gold	0	0	Legendary	1458
+Saesenthessis	9	ST	Unit	Gold	9	0	Legendary	1188
+Salamander	9	SY	Unit	Gold	1	0	Legendary	2328
+Sandor de Baccala	9	NG	Unit	Gold	4	0	Epic	4216
+Seltkirk of Gulet	9	NR	Unit	Gold	5	0	Legendary	1609
+She-Troll of Vergen	9	MO	Unit	Gold	5	0	Epic	1511
+Shilard Fitz-Oesterlen	9	NG	Unit	Gold	6	0	Legendary	1374
+Sigi Reuven	9	SY	Unit	Gold	3	0	Legendary	1850
+Sigrdrifa's Rite	9	SK	Special	Gold	0	0	Epic	1250
+Sir Scratch-a-Lot	9	MO	Unit	Gold	4	0	Epic	3810
+Skjordal Drummond	9	SK	Unit	Gold	4	0	Epic	2237
+Sticky Situation	9	ST	Artifact	Gold	0	0	Epic	5596
+Stregobor	9	NU	Unit	Gold	5	0	Epic	1394
+Svalblod Totem	9	SK	Artifact	Gold	0	0	Legendary	1667
+The Maiden's Shield	9	NR	Unit	Gold	4	0	Epic	3805
+The Sausage Maker	9	SY	Unit	Gold	6	0	Legendary	1868
+Tinboy	9	SY	Unit	Gold	4	0	Legendary	1897
+Tissaia de Vries	9	NR	Unit	Gold	6	0	Legendary	3368
+Triss: Butterflies	9	NU	Unit	Gold	5	0	Legendary	1079
+Triss: Telekinesis	9	NU	Unit	Gold	3	0	Legendary	1644
+Ulfhedinn	9	SK	Unit	Gold	6	0	Legendary	1407
+Ulrich	9	SY	Unit	Gold	3	2	Legendary	1780
+Uma's Curse	9	NU	Special	Gold	0	0	Legendary	1361
+Unicorn	9	NU	Unit	Gold	4	0	Legendary	1035
+Vanadain	9	ST	Unit	Gold	5	0	Epic	2009
+Vandergrift	9	NR	Unit	Gold	6	0	Legendary	1610
+Vereena	9	MO	Unit	Gold	6	0	Legendary	5625
+Vesemir: Mentor	9	NU	Unit	Gold	3	0	Legendary	1476
+Vilgefortz	9	NG	Unit	Gold	5	0	Legendary	1289
+Vivaldi Bank	9	SY	Special	Gold	0	0	Legendary	1851
+Vivienne: Oriole	9	NU	Unit	Gold	1	0	Epic	1397
+War Elephant	9	NR	Unit	Gold	8	0	Legendary	1999
+Water of Brokilon	9	ST	Special	Gold	0	0	Legendary	1371
+Weavess: Incantation	9	MO	Unit	Gold	5	0	Legendary	1466
+Xarthisius	9	NG	Unit	Gold	5	0	Legendary	1292
+Yennefer of Vengerberg	9	NU	Unit	Gold	2	0	Legendary	1014
+Yennefer: Conjurer	9	NU	Unit	Gold	6	0	Legendary	1019
+Yennefer's Invocation	9	NG	Special	Gold	0	0	Legendary	1604
+Zoltan Chivay	9	ST	Unit	Gold	5	4	Legendary	1192
+Aguara	8	NU	Unit	Gold	8	0	Legendary	1365
+Alissa Henson	8	NU	Unit	Gold	5	0	Epic	3400
+Alpha Werewolf	8	MO	Unit	Gold	4	0	Epic	1419
+Alzur's Double-Cross	8	NU	Special	Gold	0	0	Epic	1050
+Anna Henrietta	8	NG	Unit	Gold	3	0	Legendary	1373
+Arachas Behemoth	8	MO	Unit	Gold	4	0	Epic	1138
+Archgriffin	8	NR	Unit	Gold	6	0	Legendary	2357
+Ard Gaeth	8	MO	Special	Gold	0	0	Legendary	2189
+Avallac'h: Sage	8	NU	Unit	Gold	1	0	Legendary	1018
+Barnabas Beckenbauer	8	ST	Unit	Gold	6	0	Epic	1576
+Bekker's Dark Mirror	8	NU	Special	Gold	0	0	Epic	1063
+Birna Bran	8	SK	Unit	Gold	6	0	Legendary	1236
+Bjorn Stormursson	8	SK	Unit	Gold	4	1	Epic	3797
+Black Rayla	8	NR	Unit	Gold	6	0	Epic	1573
+Blizzard	8	NU	Special	Gold	0	0	Epic	1047
+Brehen	8	ST	Unit	Gold	4	0	Epic	2336
+Caesar Bilzen	8	SY	Unit	Gold	5	0	Epic	1869
+Caleb Menge	8	SY	Unit	Gold	5	0	Legendary	1399
+Cantarella	8	NG	Unit	Gold	1	0	Epic	1302
+Coen	8	NR	Unit	Gold	2	0	Epic	2356
+Coral	8	SK	Unit	Gold	6	0	Legendary	1238
+Corrupted Flaminica	8	SK	Unit	Gold	1	0	Epic	1674
+Delirium	8	SK	Special	Gold	0	0	Epic	1277
+Dennis Cranmer	8	ST	Unit	Gold	6	0	Epic	1196
+Dethmold	8	NR	Unit	Gold	6	0	Epic	1087
+Dol Dhu Lokke	8	MO	Artifact	Gold	0	0	Legendary	2319
+Dragon's Dream	8	NU	Special	Gold	0	0	Epic	1589
+Drakenborg	8	NR	Artifact	Gold	0	0	Epic	5564
+Dudu	8	NU	Unit	Gold	1	0	Epic	1020
+Ele'yas	8	ST	Unit	Gold	7	0	Epic	1209
+Eudora Breckenriggs	8	ST	Unit	Gold	1	1	Legendary	5621
+Eyck of Denesle	8	NU	Unit	Gold	3	0	Legendary	1483
+Flyndr's Crew	8	SY	Unit	Gold	3	0	Epic	3814
+Foltest's Pride	8	NR	Unit	Gold	5	1	Epic	1558
+Francis Bedlam	8	NU	Unit	Gold	6	0	Epic	1032
+Frightener: Dormant	8	MO	Artifact	Gold	0	0	Epic	1141
+Frog Mating Season	8	ST	Special	Gold	0	0	Epic	4070
+Gascon	8	NU	Unit	Gold	2	0	Legendary	1520
+Ge'els	8	MO	Unit	Gold	2	0	Legendary	1128
+Glorious Hunt	8	NU	Special	Gold	0	0	Epic	1579
+Gorthur Gvaed	8	NG	Artifact	Gold	0	0	Legendary	2309
+Guillaume de Launfal	8	NG	Unit	Gold	2	0	Epic	4062
+Haern Caduch	8	SK	Artifact	Gold	0	0	Legendary	2349
+Hubert Rejk	8	NR	Unit	Gold	5	0	Epic	1391
+Idarran of Ulivo	8	NU	Unit	Gold	5	0	Legendary	2368
+Imke	8	SY	Unit	Gold	6	0	Legendary	1882
+Imlerith	8	MO	Unit	Gold	3	0	Legendary	1652
+Imlerith's Wrath	8	MO	Special	Gold	0	0	Legendary	1131
+Iris' Companions	8	NU	Unit	Gold	4	0	Epic	1386
+Isbel of Hagge	8	NG	Unit	Gold	6	0	Legendary	1572
+Isengrim Faoiltiarna	8	ST	Unit	Gold	5	0	Legendary	1189
+Isengrim's Council	8	ST	Special	Gold	0	0	Legendary	1607
+Ithlinne Aegli	8	ST	Unit	Gold	6	0	Legendary	1194
+Junod of Belhaven	8	SK	Unit	Gold	7	0	Epic	2348
+Kaer Seren	8	NR	Artifact	Gold	0	0	Legendary	2359
+Keldar	8	NR	Unit	Gold	4	1	Epic	2358
+King Belohun	8	NR	Unit	Gold	6	0	Epic	2220
+Knickers	8	NU	Unit	Gold	3	1	Legendary	1684
+Knighthood	8	NR	Special	Gold	0	0	Epic	1777
+Knut the Callous	8	SK	Unit	Gold	7	0	Legendary	1666
+Lake Guardian: Dusk Aspect	8	ST	Unit	Gold	1	0	Epic	3801
+Lieutenant von Herst	8	SY	Unit	Gold	5	1	Epic	1751
+Lydia van Bredevoort	8	NG	Unit	Gold	4	0	Epic	3380
+Madman Lugos	8	SK	Unit	Gold	5	0	Legendary	1237
+Manticore Venom	8	NU	Special	Gold	0	0	Epic	1055
+Merigold's Hailstorm	8	NU	Special	Gold	0	0	Epic	1043
+Milaen	8	ST	Unit	Gold	4	0	Epic	1003
+Moreelse	8	SY	Unit	Gold	4	0	Epic	1853
+Nithral	8	MO	Unit	Gold	7	0	Epic	1151
+Olgierd von Everec	8	NU	Unit	Gold	8	0	Epic	1026
+One-Eyed Betsy	8	NU	Unit	Gold	7	2	Epic	1926
+Ozzrel	8	MO	Unit	Gold	1	0	Epic	1634
+Pavko Gale	8	ST	Unit	Gold	5	0	Epic	1630
+Prince Stennis	8	NR	Unit	Gold	3	0	Epic	1088
+Princess Pavetta	8	NR	Unit	Gold	5	0	Epic	1090
+Priscilla	8	NR	Unit	Gold	5	0	Legendary	1082
+Reynard Odo	8	NR	Unit	Gold	8	0	Legendary	1479
+Rioghan the Undying	8	SK	Unit	Gold	8	0	Epic	3401
+Ruehin	8	MO	Unit	Gold	4	0	Legendary	1001
+Saber-Tooth Tiger	8	ST	Unit	Gold	7	0	Legendary	2338
+Sabrina Glevissig	8	NR	Unit	Gold	1	0	Epic	1086
+Saer Qu'an	8	NU	Unit	Gold	2	0	Epic	2005
+Salamandra Hideout	8	SY	Artifact	Gold	0	0	Legendary	2329
+Savolla	8	SY	Unit	Gold	6	0	Legendary	1756
+Snowdrop	8	NU	Unit	Gold	2	0	Legendary	2439
+Stygga Castle	8	ST	Artifact	Gold	0	0	Legendary	2339
+Summoning Circle	8	NU	Artifact	Gold	0	0	Epic	1333
+Svanrige Tuirseach	8	SK	Unit	Gold	3	0	Epic	1251
+Terror of the Seas	8	SK	Unit	Gold	4	2	Epic	1940
+The Flying Redanian	8	SY	Unit	Gold	3	0	Legendary	1883
+The Naglfar	8	MO	Special	Gold	0	0	Legendary	1494
+Toad Prince	8	MO	Unit	Gold	3	0	Epic	1153
+Torque	8	ST	Unit	Gold	5	0	Epic	3386
+Toruviel	8	ST	Unit	Gold	6	0	Epic	1199
+Traheaern var Vdyffir	8	NG	Unit	Gold	2	0	Epic	1524
+Triangle Within a Triangle	8	NU	Special	Gold	0	0	Epic	1456
+Triss Merigold	8	NU	Unit	Gold	3	0	Legendary	1012
+Tunnel Drill	8	SY	Unit	Gold	5	0	Epic	1870
+Ulula	8	SK	Unit	Gold	7	0	Epic	4066
+Vivienne de Tabris	8	NG	Unit	Gold	4	0	Legendary	1398
+Vypper	8	NG	Unit	Gold	8	2	Legendary	2307
+Vysogota of Corvo	8	NR	Unit	Gold	4	0	Legendary	1719
+Walter Veritas	8	SY	Unit	Gold	5	0	Legendary	1968
+Warritt the All-Seeing	8	NG	Unit	Gold	7	0	Epic	2308
+Whispering Hillock	8	MO	Special	Gold	0	0	Legendary	1602
+Whoreson Senior	8	SY	Unit	Gold	5	0	Legendary	1842
+Whoreson's Freak Show	8	SY	Unit	Gold	4	1	Epic	1738
+Winter Queen	8	MO	Unit	Gold	3	0	Epic	2190
+Wolfsbane	8	NU	Special	Gold	0	0	Legendary	1470
+Yarpen Zigrin	8	ST	Unit	Gold	6	0	Legendary	1208
+Yennefer: Divination	8	NU	Unit	Gold	3	0	Legendary	1651
+Zoltan: Scoundrel	8	NU	Unit	Gold	4	0	Legendary	1015
+Adriano the Mink	7	SY	Unit	Gold	6	0	Epic	1902
+Aelirenn	7	ST	Unit	Gold	4	0	Legendary	1206
+Albrich	7	NG	Unit	Gold	3	0	Epic	1293
+Anna Strenger	7	NR	Unit	Gold	5	0	Epic	1689
+Armored Arachas	7	MO	Unit	Gold	5	2	Epic	1915
+Assire var Anahid	7	NG	Unit	Gold	5	0	Epic	1294
+Axel Three-Eyes	7	SK	Unit	Gold	4	0	Epic	1986
+Barclay Els	7	ST	Unit	Gold	4	0	Epic	1202
+Bart	7	SY	Unit	Gold	6	4	Epic	4081
+Bekker's Rockslide	7	NU	Special	Gold	0	0	Epic	1621
+Bernard Loredo	7	NR	Unit	Gold	5	0	Epic	5601
+Black Blood	7	NU	Artifact	Gold	0	0	Epic	1633
+Blueboy Lugos	7	SK	Unit	Gold	7	0	Epic	1240
+Boris	7	SY	Unit	Gold	5	0	Epic	1838
+Bride of the Sea	7	SK	Unit	Gold	4	0	Epic	1931
+Cadaverine	7	NG	Special	Gold	0	0	Epic	1586
+Caretaker	7	NU	Unit	Gold	7	0	Legendary	1135
+Champion's Charge	7	SK	Special	Gold	0	0	Epic	1241
+Commander's Horn	7	NU	Special	Gold	0	0	Epic	1048
+Cosimo Malaspina	7	NU	Unit	Gold	5	0	Legendary	2367
+Cynthia	7	NG	Unit	Gold	7	0	Epic	1295
+Cyprian Wiley	7	NU	Unit	Gold	5	0	Epic	1033
+Deception	7	ST	Artifact	Gold	0	0	Epic	5595
+Dire Mutated Hound	7	SY	Unit	Gold	4	2	Epic	1740
+Doadrick Leumaerts	7	SY NG	Unit	Gold	8	0	Legendary	1896
+Donar an Hindar	7	SK	Unit	Gold	5	0	Epic	1243
+Dulla kh'Amanni	7	NU	Unit	Gold	6	0	Epic	1977
+Dunca	7	ST	Unit	Gold	5	1	Epic	2211
+Ermion	7	SK	Unit	Gold	1	0	Legendary	1234
+Eskel	7	NU	Unit	Gold	4	0	Epic	1021
+Eveline Gallo	7	SY	Unit	Gold	5	0	Epic	5572
+Ewald Borsodi	7	SY	Unit	Gold	6	0	Epic	1753
+Fabian Hale	7	SY	Unit	Gold	6	0	Epic	2054
+False Ciri	7	NG	Unit	Gold	1	0	Epic	1304
+Fauve	7	ST	Unit	Gold	1	0	Legendary	1403
+Ferko the Sculptor	7	SY	Unit	Gold	1	0	Legendary	1867
+Frenzied D'ao	7	NU	Unit	Gold	4	0	Epic	1178
+Fringilla Vigo	7	NG	Unit	Gold	6	0	Epic	1297
+Gaetan	7	ST	Unit	Gold	5	0	Epic	2337
+Gellert Bleinheim	7	SY	Unit	Gold	5	0	Epic	2326
+Geralt: Aard	7	NU	Unit	Gold	4	0	Legendary	1017
+Gerd	7	SK	Unit	Gold	8	0	Epic	2346
+Golyat	7	MO	Unit	Gold	12	0	Epic	1355
+Greater Brothers	7	SY	Unit	Gold	13	5	Epic	1433
+Hammond	7	SY SK	Unit	Gold	7	0	Epic	1884
+Harald Gord	7	SY ST	Unit	Gold	2	0	Epic	1873
+Harald Houndsnout	7	SK	Unit	Gold	5	0	Epic	1347
+Herkja Drummond	7	SK	Unit	Gold	5	1	Epic	2238
+Holger Blackhand	7	SK	Unit	Gold	6	0	Epic	1246
+Immortals	7	NR	Unit	Gold	5	0	Epic	2001
+Imperial Golem	7	NG	Unit	Gold	13	0	Epic	1180
+Imperial Manticore	7	MO	Unit	Gold	5	0	Epic	1146
+Iris: Shade	7	NU	Unit	Gold	5	0	Legendary	1742
+Ixora	7	SY	Unit	Gold	6	0	Epic	5613
+John Natalis	7	NR	Unit	Gold	1	0	Legendary	1075
+Kennet and Gar	7	NR	Unit	Gold	6	0	Epic	4075
+King Roegner	7	NR	Unit	Gold	4	0	Legendary	1717
+Lady of the Lake	7	NU	Unit	Gold	1	0	Legendary	1697
+Lambert	7	NU	Unit	Gold	4	0	Epic	1023
+Leo	7	NU	Unit	Gold	4	0	Epic	1486
+Letho of Gulet	7	NG	Unit	Gold	8	0	Legendary	1285
+Leticia Charbonneau	7	NR	Unit	Gold	5	0	Epic	3366
+Ludovicus Brunenbaum	7	SY	Unit	Gold	6	0	Epic	1997
+Mad Kiyan	7	NR	Unit	Gold	7	0	Legendary	1611
+Marching Orders	7	NU	Special	Gold	0	0	Epic	1331
+Master of Ceremonies	7	NG	Unit	Gold	6	0	Epic	3793
+Menno Coehoorn	7	NG	Unit	Gold	1	0	Legendary	1286
+Milton de Peyrac-Peyran	7	NG	Unit	Gold	5	0	Epic	1395
+Milva	7	ST	Unit	Gold	4	0	Legendary	1191
+Miruna	7	MO	Unit	Gold	5	0	Legendary	1137
+Morkvarg	7	SK	Unit	Gold	5	0	Epic	1248
+Nathaniel Pastodi	7	SY NR	Unit	Gold	6	0	Epic	1791
+Necromancy	7	NU	Special	Gold	0	0	Epic	1332
+Nivellen	7	NU	Unit	Gold	8	0	Epic	1392
+Onager	7	NR	Unit	Bronze	4	0	Common	5604
+Operator	7	NU	Unit	Gold	4	0	Epic	1027
+Prophet	7	NG	Unit	Gold	8	0	Epic	3940
+Protofleder	7	MO	Unit	Gold	4	0	Epic	1677
+Pugo Boom-Breaker	7	SY MO	Unit	Gold	12	0	Epic	1840
+Raiding Fleet	7	SK	Special	Gold	0	0	Epic	1939
+Rat Catcheress	7	MO	Unit	Gold	10	0	Epic	2051
+Reaver Hunters	7	NR	Unit	Bronze	2	2	Rare	1104
+Redanian Secret Service	7	NR	Unit	Bronze	1	0	Rare	5565
+Roland Bleinheim	7	SY	Unit	Gold	6	0	Epic	2325
+Runewright	7	NU	Unit	Gold	7	0	Epic	1978
+Sabrina's Inferno	7	NR	Special	Gold	0	0	Epic	1626
+Sacred Flame	7	SY	Artifact	Gold	0	0	Legendary	1741
+Saul de Navarette	7	SY	Unit	Gold	4	0	Epic	1975
+Seagull	7	SK	Unit	Bronze	2	0	Common	3799
+Serpent Trap	7	ST	Artifact	Gold	0	0	Epic	1228
+Serrit	7	NG	Unit	Gold	7	0	Epic	1301
+Shaping Nature	7	ST	Special	Gold	0	0	Legendary	2209
+Sheldon Skaggs	7	ST	Unit	Gold	6	0	Epic	1207
+Siegfried of Denesle	7	NU	Unit	Gold	6	0	Epic	1762
+Surrender	7	NU	Special	Gold	0	0	Epic	1930
+Sweers	7	NG	Unit	Gold	5	0	Epic	1298
+Tavern Brawl	7	SY	Special	Gold	0	0	Epic	1886
+Tempest	7	NU	Special	Gold	0	0	Epic	1655
+Tesham Mutna Sword	7	NU	Special	Gold	0	0	Legendary	1698
+The Apiarian Phantom	7	MO	Unit	Gold	4	0	Epic	2191
+The Beast	7	MO	Unit	Gold	5	0	Epic	1389
+Treason	7	NG	Special	Gold	0	0	Epic	1326
+Vabjorn	7	SK	Unit	Gold	1	0	Legendary	1335
+Vandergrift's Blade	7	NR	Artifact	Gold	0	0	Epic	1620
+Ves	7	NR	Unit	Gold	7	0	Epic	1084
+Vesemir	7	NU	Unit	Gold	4	0	Epic	1022
+Vildkaarl	7	SK	Unit	Gold	3	0	Epic	1669
+Vissegerd	7	NR	Unit	Gold	6	2	Epic	1718
+Vlodimir von Everec	7	NU	Unit	Gold	5	0	Epic	1795
+Voymir	7	NR	Unit	Gold	6	1	Epic	1805
+War Chariot	7	NR	Unit	Gold	6	0	Epic	1976
+Weavess	7	MO	Unit	Gold	7	0	Epic	1145
+Weeping Willow	7	ST	Unit	Gold	5	0	Epic	1725
+Whispess	7	MO	Unit	Gold	6	0	Epic	1143
+Whispess: Tribute	7	MO	Unit	Gold	1	0	Legendary	1464
+Windhalm of Attre	7	NR	Unit	Gold	4	0	Epic	1720
+Xavier Moran	7	ST	Unit	Gold	5	0	Epic	1383
+Yaevinn	7	ST	Unit	Gold	4	0	Epic	1198
+Abaya	6	MO	Unit	Gold	4	0	Epic	1140
+Abordage	6	SK	Special	Bronze	0	0	Rare	5591
+Acid Spit	6	MO	Special	Gold	0	0	Epic	5568
+Adalbertus Kalkstein	6	SY	Unit	Gold	6	0	Epic	1901
+Alumni	6	NR	Unit	Bronze	4	0	Rare	3391
+An Craite Greatsword	6	SK	Unit	Bronze	10	0	Rare	1344
+Ancient Foglet	6	MO	Unit	Bronze	4	0	Rare	1159
+Arcane Tome	6	NU	Artifact	Gold	0	0	Legendary	3933
+Arnvald	6	SK	Unit	Gold	6	0	Epic	1670
+Auckes	6	NG	Unit	Gold	6	0	Epic	1300
+Berengar	6	NU	Unit	Gold	11	0	Epic	1457
+Blightmaker	6	NG	Unit	Bronze	4	0	Rare	1829
+Blue Stripes Commando	6	NR	Unit	Bronze	5	0	Rare	1111
+Bone Talisman	6	NU	Special	Bronze	0	0	Common	1603
+Botchling	6	NR	Unit	Gold	5	0	Epic	1122
+Brewess	6	MO	Unit	Gold	6	0	Epic	1144
+Cat Witcher Mentor	6	ST	Unit	Bronze	1	0	Rare	2342
+Ceallach Dyffryn	6	NG	Unit	Gold	6	0	Epic	1305
+Ciaran aep Easnillen	6	ST	Unit	Gold	6	0	Epic	1201
+Count Caldwell	6	NU	Unit	Gold	10	0	Epic	1480
+Crushing Trap	6	ST	Artifact	Bronze	0	0	Rare	1539
+Damnation	6	SY	Special	Gold	0	0	Epic	1862
+Dead Man's Tongue	6	NG	Special	Gold	0	0	Epic	1828
+Decoy	6	NU	Special	Gold	0	0	Epic	1042
+Derran	6	SK	Unit	Gold	8	0	Epic	1004
+Djenge Frett	6	SK	Unit	Gold	7	0	Epic	1242
+Dorregaray of Vole	6	NU	Unit	Gold	6	0	Epic	1390
+Draig Bon-Dhu	6	SK	Unit	Gold	5	0	Epic	2299
+Dwimveandra	6	NU	Unit	Bronze	3	0	Rare	3376
+Egmund	6	NR	Unit	Gold	5	1	Epic	2222
+Eibhear Hattori	6	ST	Unit	Gold	7	0	Epic	1515
+Endrega Queen	6	MO	Unit	Gold	6	2	Epic	1918
+Etriel	6	ST	Unit	Gold	5	0	Epic	1988
+Fallen Knight	6	SY	Unit	Bronze	4	0	Common	1758
+Farseer	6	ST	Unit	Bronze	5	0	Common	1441
+Fercart	6	NG	Unit	Gold	3	0	Epic	3357
+Fergus var Emreis	6	NG	Unit	Gold	7	0	Epic	2075
+Firesworn Scribe	6	SY	Unit	Bronze	5	0	Common	1865
+Fisher King	6	NU	Unit	Gold	6	0	Epic	1680
+Fleder	6	MO	Unit	Bronze	4	0	Rare	1411
+Gael	6	MO	Unit	Gold	5	0	Epic	1681
+Giant Boar	6	SK	Unit	Gold	5	0	Epic	1612
+Giant Toad	6	MO	Unit	Bronze	4	0	Rare	3948
+Gigascorpion Decoction	6	SK	Special	Gold	0	0	Epic	1971
+Glynnis aep Loernach	6	NG	Unit	Gold	5	2	Epic	1936
+Gremist	6	SK	Unit	Gold	6	0	Epic	1245
+Hawker Smuggler	6	ST	Unit	Bronze	6	0	Rare	1224
+Heymaey Flaminica	6	SK	Unit	Gold	6	0	Epic	1452
+Highland Warlord	6	SK	Unit	Bronze	3	3	Rare	3942
+Horst Borsodi	6	SY	Unit	Gold	5	0	Epic	1737
+Hvitr and Aelydia	6	SY	Unit	Gold	5	0	Epic	1888
+Hym	6	SK	Unit	Gold	1	0	Legendary	1405
+Ida Emean aep Sivney	6	ST	Unit	Gold	7	0	Epic	1197
+Imperial Practitioner	6	NG	Unit	Bronze	4	0	Rare	3381
+Istredd	6	NR	Unit	Gold	6	0	Epic	2041
+Johnny	6	NU	Unit	Gold	5	0	Epic	1030
+Jutta an Dimun	6	SK	Unit	Gold	13	0	Epic	1247
+Kaedweni Revenant	6	NR	Unit	Bronze	4	0	Rare	1613
+Kayran	6	MO	Unit	Gold	5	0	Legendary	1136
+Kerack Frigate	6	NR	Unit	Bronze	5	1	Rare	2224
+Kikimore Stalker	6	MO	Unit	Bronze	3	0	Rare	5569
+Kikimore Worker	6	MO	Unit	Bronze	4	3	Common	1914
+Kingslayer	6	NG	Unit	Bronze	3	0	Rare	1429
+Kurt	6	SY	Unit	Gold	6	0	Epic	1804
+Lacerate	6	NU	Special	Bronze	0	0	Common	1281
+Lyrian Arbalest	6	NR	Unit	Bronze	4	0	Common	1541
+Mahakam Horn	6	ST	Artifact	Gold	0	0	Epic	1584
+Malena	6	ST	Unit	Gold	6	0	Epic	1205
+Margarita Laux-Antille	6	NR	Unit	Gold	6	0	Epic	1091
+Marlene de Trastamara	6	NU	Unit	Gold	7	0	Epic	2248
+Master of Puppets	6	NG	Unit	Bronze	3	0	Rare	3358
+Mastercrafted Spear	6	NU	Special	Bronze	0	0	Rare	1562
+Messenger of the Sea	6	SK	Unit	Bronze	4	0	Rare	3384
+Morenn	6	ST	Unit	Gold	5	0	Epic	1203
+Muirlega	6	ST	Unit	Gold	6	0	Epic	1989
+Nauzicaa Sergeant	6	NG	Unit	Bronze	4	0	Common	1314
+Octavia Hale	6	SY	Unit	Gold	6	0	Epic	3396
+Offering to the Sea	6	SK	Special	Gold	0	0	Epic	1825
+Old Speartip: Asleep	6	MO	Unit	Gold	6	2	Epic	1155
+Orb of Insight	6	ST	Special	Bronze	0	0	Rare	3364
+Palmerin de Launfal	6	NG	Unit	Gold	4	0	Epic	1396
+Parasite	6	MO	Special	Gold	0	0	Epic	1581
+Paulie Dahlberg	6	ST	Unit	Gold	7	0	Epic	1632
+Penitent	6	MO	Unit	Gold	1	0	Epic	2008
+Percival Schuttenbach	6	ST	Unit	Gold	4	2	Epic	1920
+Peter Saar Gwynleve	6	NG	Unit	Gold	3	0	Epic	1296
+Pitfall Trap	6	ST	Artifact	Gold	0	0	Epic	1555
+Prince Villem	6	NU	Unit	Gold	1	0	Epic	1503
+Procession of Penance	6	SY	Unit	Gold	12	0	Epic	1750
+Prophet Lebioda	6	SY NR	Unit	Gold	7	0	Legendary	1860
+Queen of the Night	6	MO	Unit	Gold	6	0	Epic	1683
+Reaver Scout	6	NR	Unit	Bronze	2	1	Common	1106
+Reinforcements	6	NR	Special	Gold	0	0	Epic	1125
+Rico Meiersdorf	6	SY NG	Unit	Gold	1	0	Epic	1900
+Roderick de Wett	6	SY	Unit	Gold	5	1	Epic	1793
+Roderick of Dun Tynne	6	NG	Unit	Gold	1	0	Epic	1706
+Rot Tosser	6	NG	Unit	Bronze	4	0	Rare	1307
+Sangreal	6	NU	Special	Gold	0	0	Epic	1657
+Sapper	6	NU	Unit	Bronze	1	2	Common	1560
+Sarah	6	NU	Unit	Gold	5	0	Epic	1031
+Shady Vendor	6	SY	Unit	Bronze	4	0	Rare	3950
+Ship Ballista	6	NR	Unit	Bronze	3	2	Rare	5603
+Siege Master	6	NR	Unit	Bronze	2	1	Common	1121
+Sile de Tansarville	6	NR	Unit	Gold	6	0	Epic	1085
+Sir Skewertooth	6	SY	Unit	Gold	5	1	Epic	1871
+Sirssa	6	ST	Unit	Gold	5	0	Epic	1404
+Skellige Storm	6	NU	Special	Gold	0	0	Epic	1044
+Skjall	6	SK	Unit	Gold	10	0	Epic	1462
+Slave Driver	6	NG	Unit	Bronze	3	0	Common	1533
+Spotter	6	NG	Unit	Bronze	3	0	Common	1308
+Spring Equinox	6	NU	Special	Bronze	0	0	Rare	1699
+Stammelford's Tremors	6	NU	Special	Bronze	0	0	Common	1045
+Tamara Strenger	6	SY	Unit	Gold	7	0	Legendary	1400
+Temerian Infantry	6	NR	Unit	Bronze	3	0	Common	1118
+Thaler	6	NR	Unit	Gold	7	0	Epic	1083
+The Last Wish	6	NU	Special	Gold	0	0	Epic	1041
+Thirsty Dame	6	NG	Unit	Bronze	4	0	Common	2021
+Tourney Shaelmaar	6	NG	Unit	Gold	5	0	Legendary	1388
+Townsfolk	6	SY	Unit	Bronze	4	0	Common	1856
+Treant Boar	6	ST	Unit	Gold	6	0	Epic	1447
+Trial of the Grasses	6	NU	Special	Gold	0	0	Legendary	1381
+Troll Porter	6	NU	Unit	Gold	6	0	Epic	3937
+Trollololo	6	NR	Unit	Gold	4	0	Epic	1089
+Udalryk an Brokvar	6	SK	Unit	Gold	6	0	Epic	1252
+Urcheon of Erlenwald	6	NG	Unit	Gold	5	1	Epic	2076
+Vaedermakar	6	NU	Unit	Gold	6	0	Epic	1049
+Van Moorlehem's Cupbearer	6	NG	Unit	Gold	6	0	Epic	1974
+Vanhemar	6	NG	Unit	Gold	4	0	Epic	1299
+Vincent Meis	6	NR	Unit	Gold	4	0	Epic	1401
+Viper Witcher Mentor	6	NG	Unit	Bronze	1	0	Rare	2312
+Vreemde	6	NG	Unit	Gold	6	0	Epic	1353
+Vrygheff	6	NG	Unit	Gold	7	0	Epic	1531
+Wagon	6	NU	Unit	Bronze	5	3	Common	1664
+War of Clans	6	SK	Special	Bronze	0	0	Rare	2239
+Werecat	6	MO	Unit	Gold	4	0	Epic	1418
+Wererat	6	MO	Unit	Gold	6	0	Epic	2318
+Wheel of Fortune	6	SY	Special	Gold	0	0	Epic	1846
+Xavier Lemmens	6	NU	Unit	Gold	6	0	Epic	1502
+Yoana	6	SK	Unit	Gold	6	0	Epic	1624
+Zoltan's Company	6	ST	Special	Gold	0	0	Epic	2300
+Adrenaline Rush	5	NU	Special	Bronze	0	0	Rare	1056
+Aen Elle Aristocrat	5	MO	Unit	Bronze	4	0	Rare	4078
+Aen Elle Slave Trader	5	MO	Unit	Bronze	4	0	Common	4079
+Alba Armored Cavalry	5	NG	Unit	Bronze	5	1	Rare	1490
+Alba Pikeman	5	NG	Unit	Bronze	4	0	Common	1316
+Alp	5	MO	Unit	Bronze	4	0	Common	1385
+Alzur's Thunder	5	NU	Special	Bronze	0	0	Common	1051
+Amnesty	5	NG	Special	Bronze	0	0	Rare	2078
+An Craite Longship	5	SK	Unit	Bronze	4	1	Rare	1268
+An Craite Raiders	5	SK	Unit	Bronze	4	0	Rare	2240
+Antherion	5	ST	Unit	Bronze	5	0	Rare	3802
+Arachas Venom	5	NU	Special	Bronze	0	0	Common	1002
+Ard Feainn Crossbowman	5	NG	Unit	Bronze	3	1	Rare	1956
+Ard Feainn Light Cavalry	5	NG	Unit	Bronze	3	1	Common	1958
+Aretuza Adept	5	NR	Unit	Bronze	5	0	Rare	1338
+Armorer's Workshop	5	NU	Special	Bronze	0	0	Common	1951
+Armory	5	NU	Artifact	Gold	0	0	Epic	1929
+Artefact Compression	5	NU	Special	Gold	0	0	Epic	1356
+Assassination	5	NG	Special	Bronze	0	0	Rare	1420
+Backup Plan	5	ST	Special	Bronze	0	0	Rare	5561
+Barbegazi	5	MO	Unit	Bronze	6	0	Rare	1635
+Bare-Knuckle Brawler	5	SY	Unit	Bronze	4	0	Common	1879
+Barghest	5	MO	Unit	Bronze	5	0	Rare	1409
+Battering Ram	5	NR	Unit	Bronze	4	0	Rare	1352
+Bear Witcher	5	SK	Unit	Bronze	9	0	Rare	2350
+Bear Witcher Mentor	5	SK	Unit	Bronze	3	1	Rare	2352
+Bearification	5	NU	Special	Gold	0	0	Epic	3377
+Bloody Flail	5	NR	Special	Gold	0	0	Epic	1563
+Bloody Good Friends	5	SY	Unit	Bronze	6	0	Rare	1980
+Boatbuilders	5	SK	Unit	Bronze	6	0	Common	1963
+Boiling Oil	5	NR	Special	Bronze	0	0	Common	1982
+Bountiful Harvest	5	ST	Special	Bronze	0	0	Rare	3387
+Braenn	5	ST	Unit	Gold	5	0	Epic	1204
+Brokvar Warrior	5	SK	Unit	Bronze	3	0	Common	4068
+Caravan Vanguard	5	NU	Unit	Bronze	3	0	Rare	2031
+Carroballista	5	NR	Unit	Bronze	5	0	Common	2026
+Casino Bouncers	5	SY	Unit	Bronze	5	0	Common	1848
+Casting Contest	5	NR	Special	Bronze	0	0	Rare	2049
+Cat Witcher	5	ST	Unit	Bronze	4	0	Rare	2340
+Cat Witcher Saboteur	5	ST	Unit	Bronze	5	0	Rare	2343
+Chimera	5	MO	Unit	Bronze	6	0	Rare	2322
+Cintrian Royal Guard	5	NR	Unit	Bronze	5	0	Common	1714
+Cintrian Spellweaver	5	NR	Unit	Bronze	4	0	Common	1715
+Cleric of the Flaming Rose	5	SY	Unit	Bronze	4	0	Rare	1430
+Coated Weapons	5	NG	Special	Bronze	0	0	Common	2314
+Coerced Blacksmith	5	SY	Unit	Bronze	5	0	Common	1877
+Combat Engineer	5	NG	Unit	Bronze	4	0	Common	1318
+Contaminator	5	NG	Unit	Bronze	5	0	Rare	4217
+Coodcoodak	5	NR	Unit	Gold	6	0	Epic	1716
+Crow Clan Preacher	5	SK	Unit	Bronze	4	0	Rare	2012
+Crow Messenger	5	SK	Unit	Bronze	4	0	Common	2014
+Crownsplitter Thug	5	SY	Unit	Bronze	3	0	Rare	1874
+Cyclops	5	MO	Unit	Bronze	5	0	Rare	1341
+Damned Sorceress	5	NR	Unit	Bronze	4	0	Common	1617
+Dazhbog Runestone	5	NG	Special	Gold	0	0	Epic	1599
+Deranged Corsair	5	SK	Unit	Bronze	2	0	Rare	3798
+Devana Runestone	5	MO	Special	Gold	0	0	Epic	1600
+Devil's Puffball	5	NU	Special	Bronze	0	0	Common	1693
+Dimeritium Shackles	5	NU	Special	Bronze	0	0	Common	1065
+Dimun Pirate	5	SK	Unit	Bronze	8	0	Common	1257
+Dimun Smuggler	5	SK	Unit	Bronze	3	0	Common	1451
+Dol Blathanna Sentry	5	ST	Unit	Bronze	4	1	Common	1343
+Doppler	5	NU	Unit	Bronze	2	0	Common	1618
+Drummond Queensguard	5	SK	Unit	Bronze	5	0	Rare	1260
+Drummond Shieldmaiden	5	SK	Unit	Bronze	5	0	Rare	1273
+Drummond Warmonger	5	SK	Unit	Bronze	3	0	Common	1340
+Dryad Ranger	5	ST	Unit	Bronze	4	0	Common	1349
+Duchess' Informant	5	NG	Unit	Bronze	1	0	Rare	1778
+Duen Canell Guardian	5	ST	Unit	Bronze	5	0	Rare	2215
+Dwarven Chariot	5	ST	Unit	Bronze	2	1	Rare	1941
+Elven Seer	5	ST	Unit	Bronze	4	0	Common	3365
+Endrega Larva	5	MO	Unit	Bronze	2	1	Rare	1952
+Enraged Cyclops	5	MO	Unit	Bronze	4	0	Common	5610
+Eternal Eclipse Deacon	5	NG	Unit	Bronze	3	0	Rare	3794
+Eternal Eclipse Initiate	5	NG	Unit	Bronze	3	0	Common	3795
+Excommunication	5	SY	Special	Gold	0	0	Epic	1863
+Experimental Remedy	5	NG	Special	Bronze	0	0	Rare	1309
+Feral Bond	5	SK	Special	Bronze	0	0	Rare	4067
+Fire Scorpion	5	NG	Unit	Bronze	4	0	Common	1311
+Forbidden Magic	5	NR	Special	Bronze	0	0	Rare	1616
+Freya's Blessing	5	SK	Special	Bronze	0	0	Common	1264
+Funeral Boat	5	SK	Unit	Bronze	4	0	Common	5592
+Gan Ceann	5	MO	Unit	Bronze	5	0	Rare	2053
+Ghoul	5	MO	Unit	Bronze	2	0	Common	1163
+Giantslayer	5	ST	Unit	Bronze	3	0	Rare	3944
+Griffin	5	MO	Unit	Bronze	9	0	Rare	1164
+Griffin Witcher	5	NR	Unit	Bronze	5	0	Rare	2360
+Griffin Witcher Adept	5	NR	Unit	Bronze	5	0	Common	2361
+Griffin Witcher Mentor	5	NR	Unit	Bronze	4	0	Rare	2362
+Hamadryad	5	ST	Unit	Bronze	4	0	Rare	2213
+Harpy Egg	5	MO	Unit	Bronze	3	0	Rare	1174
+Havfrue Singer	5	SK	Unit	Bronze	5	0	Rare	3361
+Heymaey Protector	5	SK	Unit	Bronze	5	0	Common	1454
+Highwaymen	5	NU	Unit	Bronze	1	1	Common	1557
+Hostage Taker	5	ST	Unit	Bronze	4	0	Rare	5597
+Ice Giant	5	MO	Unit	Bronze	7	0	Common	1149
+Illusionist	5	NG	Unit	Bronze	4	0	Common	3382
+Immortal Cavalry	5	NR	Unit	Bronze	4	0	Rare	2025
+Impera Enforcers	5	NG	Unit	Bronze	4	1	Common	1313
+Imperial Diviner	5	NG	Unit	Bronze	5	0	Rare	1421
+Imperial Fleet	5	NG	Unit	Bronze	4	0	Rare	5585
+Imperial Marine	5	NG	Unit	Bronze	3	0	Common	5586
+Incinerating Trap	5	ST	Artifact	Bronze	0	0	Rare	1229
+Incubus	5	MO	Unit	Bronze	4	0	Rare	3394
+Iron Falcon Knife Juggler	5	NU	Unit	Bronze	4	1	Rare	1947
+Kaedweni Sergeant	5	NR	Unit	Bronze	5	0	Common	1094
+Keeper of the Flame	5	SY	Unit	Bronze	4	0	Rare	1823
+Kerack City Guard	5	NR	Unit	Bronze	4	0	Rare	2226
+Kikimore Warrior	5	SY MO	Unit	Bronze	4	0	Rare	1843
+Knight-Errant	5	NR	Unit	Bronze	2	1	Rare	3807
+Lesser Witch	5	MO	Unit	Bronze	6	0	Common	1819
+Little Bird	5	SY	Unit	Bronze	5	0	Rare	4082
+Lyrian Landsknecht	5	NR	Unit	Bronze	4	0	Rare	1521
+Mage Torturer	5	NG	Unit	Bronze	5	0	Rare	2077
+Magne Division	5	NG	Unit	Bronze	1	0	Common	1348
+Magpie	5	SY	Unit	Bronze	5	0	Rare	5615
+Mahakam Marauder	5	ST	Unit	Bronze	3	0	Rare	1346
+Mandrake	5	NU	Special	Gold	0	0	Epic	1467
+Mantlet	5	NU	Unit	Bronze	4	1	Common	1556
+Maxii van Dekkar	5	NU	Unit	Gold	6	0	Epic	2366
+Meditating Mage	5	NR	Unit	Bronze	4	0	Common	3392
+Megascope	5	NU	Artifact	Bronze	0	0	Common	3349
+Melusine Cultist	5	SK	Unit	Bronze	4	1	Rare	1824
+Mercenary Contract	5	SY	Special	Gold	0	0	Epic	5614
+Moon Dust	5	NU	Special	Bronze	0	0	Common	1692
+Morana Runestone	5	ST	Special	Gold	0	0	Epic	1601
+Mutated Hounds	5	SY	Unit	Bronze	6	1	Rare	1761
+Mysterious Puzzle Box	5	NU	Artifact	Gold	0	0	Epic	3934
+Naglfar Crew	5	MO	Unit	Bronze	1	1	Rare	2193
+Naiad Fledgling	5	ST	Unit	Bronze	4	0	Common	4072
+Nature's Rebuke	5	ST	Special	Bronze	0	0	Common	2017
+Nauzicaa Brigade	5	NG	Unit	Bronze	2	1	Rare	1315
+Nekurat	5	MO	Unit	Bronze	5	0	Rare	1676
+Nilfgaardian Knight	5	NG	Unit	Bronze	9	0	Rare	1323
+Northern Wind	5	NU	Special	Bronze	0	0	Common	1643
+Odrin	5	NR	Unit	Gold	7	0	Epic	1093
+Offering	5	NU	Special	Bronze	0	0	Common	2252
+Ogre Warrior	5	MO	Unit	Bronze	5	0	Rare	5609
+Open, Sesame!	5	SY	Special	Bronze	0	0	Rare	5573
+Oxenfurt Guard	5	SY	Unit	Bronze	3	2	Common	5574
+Payday	5	SY	Special	Bronze	0	0	Common	1839
+Petri's Philter	5	NU	Artifact	Bronze	0	0	Common	1066
+Pickpocket	5	SY	Special	Gold	0	0	Epic	1903
+Piercing Missile	5	NU	Special	Bronze	0	0	Rare	1950
+Predatory Dive	5	MO	Special	Bronze	0	0	Common	1170
+Primal Savagery	5	SK	Special	Bronze	0	0	Rare	1775
+Prism Pendant	5	ST	Artifact	Gold	0	0	Epic	3943
+Prize-Winning Cow	5	NU	Unit	Gold	1	0	Epic	1028
+Pulling the Strings	5	SY	Special	Bronze	0	0	Common	4083
+Purge	5	SY	Special	Bronze	0	0	Rare	3397
+Raging Bear	5	SK	Unit	Bronze	9	0	Rare	1279
+Red Riders	5	MO	Special	Bronze	0	0	Rare	2192
+Redanian Archer	5	NR	Unit	Bronze	3	2	Common	1754
+Reinforced Ballista	5	NR	Unit	Bronze	3	1	Rare	1097
+Reinforced Trebuchet	5	NR	Unit	Bronze	5	0	Common	1116
+Renfri's Gang	5	NU	Unit	Bronze	5	0	Rare	3818
+Restore	5	SK	Special	Gold	0	0	Epic	1280
+Rivian Pikeman	5	NR	Unit	Bronze	5	0	Rare	1523
+Rock Barrage	5	NU	Special	Bronze	0	0	Common	1625
+Ronvid the Incessant	5	NR	Unit	Gold	1	0	Epic	1507
+Rotfiend	5	MO	Unit	Bronze	5	0	Common	1489
+Runeword	5	NR	Special	Bronze	0	0	Rare	1654
+Salamandra Abomination	5	SY	Unit	Bronze	5	0	Rare	2331
+Salamandra Assassin	5	SY	Unit	Bronze	4	0	Common	1821
+Salamandra Mage	5	SY	Unit	Bronze	5	0	Rare	2332
+Saov Ainmhi'dh	5	ST	Special	Gold	0	0	Epic	3363
+Scepter of Storms	5	NU	Artifact	Gold	0	0	Epic	1583
+Sea Serpent	5	SK	Unit	Bronze	2	0	Rare	5557
+Seditious Aristocrats	5	NG	Unit	Bronze	4	0	Rare	2081
+Selfeater	5	MO	Unit	Bronze	5	0	Rare	3370
+Siren	5	MO	Unit	Bronze	4	0	Common	1416
+Sly Seductress	5	SY	Unit	Bronze	5	0	Rare	1904
+Sorceress of Dol Blathanna	5	ST	Unit	Bronze	4	0	Rare	2027
+Spontaneous Evolution	5	MO	Special	Bronze	0	0	Common	2324
+Stolen Mutagens	5	SY	Special	Bronze	0	0	Common	2334
+Stribog Runestone	5	SK	Special	Gold	0	0	Epic	1597
+Stunning Blow	5	SK	Special	Bronze	0	0	Common	1965
+Succubus	5	MO	Unit	Bronze	5	0	Rare	2323
+Svalblod Priest	5	SK	Unit	Bronze	3	0	Rare	1455
+Temerian Drummer	5	NR	Unit	Bronze	5	0	Common	1492
+Thunderbolt	5	NU	Artifact	Bronze	0	0	Common	1060
+Tidecloak Hideaway	5	SY SK	Unit	Bronze	5	0	Rare	1893
+Toxicologist	5	NG	Unit	Bronze	4	0	Common	4218
+Traveling Merchant	5	NU	Unit	Bronze	5	0	Rare	1770
+Traveling Priestess	5	NR	Unit	Bronze	2	0	Rare	3946
+Treant Mantis: Stalk	5	ST	Artifact	Gold	0	0	Epic	1448
+Treasure Huntress	5	SY	Unit	Bronze	4	0	Rare	3815
+Tuirseach Veteran	5	SK	Unit	Bronze	8	0	Rare	1350
+Venendal Elite	5	NG	Unit	Bronze	4	0	Common	1514
+Viper Witcher	5	NG	Unit	Bronze	3	0	Rare	2310
+Viper Witcher Alchemist	5	NG	Unit	Bronze	2	0	Rare	2313
+Vrihedd Vanguard	5	ST	Unit	Bronze	2	0	Rare	1218
+Watchman	5	NU	Unit	Bronze	5	0	Rare	1628
+Whisperer of Dol Blathanna	5	ST	Unit	Bronze	3	0	Common	2029
+Wild Hunt Bruiser	5	MO	Unit	Bronze	5	1	Rare	2195
+Will o' the wisp	5	NU	Special	Bronze	0	0	Rare	2250
+Witch Apprentice	5	MO	Unit	Bronze	4	0	Common	2052
+Witch Hunter Executioner	5	SY	Unit	Bronze	4	0	Rare	1436
+Wyvern	5	MO	Unit	Bronze	3	0	Common	1160
+Zoria Runestone	5	NR	Special	Gold	0	0	Epic	1598
+Abandoned Girl	4	ST	Unit	Bronze	4	0	Common	2216
+Acherontia Deckhand	4	SY	Unit	Bronze	4	0	Common	5616
+Aedirnian Mauler	4	NR	Unit	Bronze	5	0	Rare	1629
+Aen Elle Conqueror	4	MO	Unit	Bronze	8	0	Common	2196
+Alba Spearman	4	NG	Unit	Bronze	4	0	Common	1317
+Alchemist	4	NG	Unit	Bronze	5	0	Common	1321
+An Craite Armorsmith	4	SK	Unit	Bronze	4	0	Common	1271
+An Craite Blacksmith	4	SK	Unit	Bronze	4	0	Common	1265
+An Craite Marauder	4	SK	Unit	Bronze	4	0	Rare	1594
+An Craite Warcrier	4	SK	Unit	Bronze	4	0	Common	1062
+An Craite Warrior	4	SK	Unit	Bronze	4	0	Common	1255
+Anglerfish	4	SK	Unit	Bronze	2	0	Common	5558
+Angry Mob	4	NG	Unit	Bronze	3	0	Common	2183
+Arachas Nest	4	MO	Special	Bronze	0	0	Common	1184
+Archespore	4	MO	Unit	Bronze	5	0	Common	1342
+Ard Feainn Heavy Cavalry	4	NG	Unit	Bronze	3	0	Common	1959
+Ard Feainn Tortoise	4	NG	Unit	Bronze	7	2	Rare	1957
+Arena Endrega	4	SY	Unit	Bronze	5	0	Common	1844
+Arena Ghoul	4	SY	Unit	Bronze	8	0	Rare	1845
+Aretuza Student	4	NR	Unit	Bronze	4	0	Common	3369
+Armor Up	4	SK	Special	Bronze	0	0	Common	2354
+Armored Drakkar	4	SK	Unit	Bronze	4	2	Rare	1961
+Assault	4	SY	Special	Bronze	0	0	Rare	1822
+Back-Alley Chemist	4	SY	Unit	Bronze	5	0	Common	1733
+Ballista	4	NR	Unit	Bronze	4	0	Common	1096
+Ban Ard Student	4	NR	Unit	Bronze	4	0	Common	2042
+Ban Ard Tutor	4	NR	Unit	Bronze	4	0	Common	1351
+Battle Preparation	4	NG	Special	Bronze	0	0	Common	1960
+Bear Witcher Adept	4	SK	Unit	Bronze	7	0	Common	2351
+Bear Witcher Quartermaster	4	SK	Unit	Bronze	4	1	Rare	2353
+Beggar	4	SY	Unit	Bronze	4	0	Common	1907
+Biting Frost	4	NU	Special	Bronze	0	0	Rare	1052
+Bleeding Effigy	4	MO	Special	Bronze	0	0	Common	3372
+Blindeye Apothecary	4	SY	Unit	Bronze	2	0	Rare	1905
+Bloody Good Fun	4	SY	Special	Bronze	0	0	Common	1849
+Blue Mountain Elite	4	ST	Unit	Bronze	3	0	Common	1225
+Blue Stripes Scout	4	NR	Unit	Bronze	4	0	Rare	1109
+Bomb Heaver	4	NU	Unit	Bronze	4	0	Rare	1540
+Bombardment	4	NR	Special	Bronze	0	0	Common	1098
+Bridge Troll	4	MO	Unit	Bronze	4	0	Common	1510
+Brokilon Sentinel	4	ST	Unit	Bronze	2	0	Rare	1438
+Brokvar Archer	4	SK	Unit	Bronze	4	0	Rare	1269
+Brokvar Hunter	4	SK	Unit	Bronze	5	0	Common	1256
+Bruxa	4	MO	Unit	Bronze	3	0	Rare	1410
+Buhurt	4	NG	Special	Bronze	0	0	Rare	4063
+Cat Witcher Adept	4	ST	Unit	Bronze	4	0	Common	2341
+Celaeno Harpy	4	MO	Unit	Bronze	5	0	Rare	1154
+Chameleon	4	ST	Unit	Bronze	4	0	Common	3803
+Cintrian Artificer	4	NR	Unit	Bronze	4	0	Rare	1710
+Cintrian Enchantress	4	NR	Unit	Bronze	4	0	Common	1711
+Cintrian Envoy	4	NR	Unit	Bronze	4	0	Common	1712
+Cintrian Knight	4	NR	Unit	Bronze	3	0	Rare	1713
+Circle of Life	4	ST	Special	Bronze	0	0	Rare	2212
+Clear Skies	4	NU	Special	Bronze	0	0	Common	1053
+Cleaver's Muscle	4	SY ST	Unit	Bronze	6	0	Rare	1875
+Cockatrice	4	MO	Unit	Bronze	4	0	Common	1473
+Confession Extractor	4	SY	Special	Bronze	0	0	Rare	3374
+Congregation	4	SY	Special	Bronze	0	0	Common	1864
+Courier	4	SY NG	Unit	Bronze	5	0	Common	1909
+Crow Clan Druid	4	SK	Unit	Bronze	4	0	Rare	2011
+Crow's Eye	4	NU	Special	Bronze	0	0	Rare	1468
+Crow's-eye Rhizome	4	SK	Special	Bronze	0	0	Common	2013
+Cursed Damsel	4	MO	Unit	Bronze	4	0	Rare	3811
+Cursed Knight	4	NR	Unit	Bronze	6	0	Rare	1614
+Cutthroat	4	NU	Unit	Bronze	5	0	Rare	1772
+Cutup Lackey	4	SY	Unit	Bronze	5	0	Common	1847
+Daerlan Soldier	4	NG	Unit	Bronze	2	0	Rare	1306
+Dancing Star	4	NU	Special	Bronze	0	0	Common	1694
+Deithwen Arbalest	4	NG	Unit	Bronze	5	0	Common	1310
+Desert Banshee	4	MO	Unit	Bronze	5	0	Rare	2028
+Dimeritium Bomb	4	NU	Special	Bronze	0	0	Common	1046
+Dimun Corsair	4	SK	Unit	Bronze	4	0	Rare	1450
+Dimun Light Longship	4	SK	Unit	Bronze	5	0	Common	1263
+Dimun Pirate Captain	4	SK	Unit	Bronze	3	0	Rare	1258
+Dimun Warship	4	SK	Unit	Bronze	1	0	Rare	1408
+Dip in the Pontar	4	SY	Special	Bronze	0	0	Common	1894
+Disgraced Brawler	4	SK	Unit	Bronze	7	0	Common	1590
+Dol Blathanna Archer	4	ST	Unit	Bronze	1	0	Common	1219
+Dol Blathanna Bomber	4	ST	Unit	Bronze	2	0	Common	1213
+Dol Blathanna Bowman	4	ST	Unit	Bronze	4	0	Rare	1223
+Drowner	4	MO	Unit	Bronze	2	0	Common	1172
+Drummond Berserker	4	SK	Unit	Bronze	4	0	Common	2243
+Drummond Villager	4	SK	Unit	Bronze	4	0	Common	2242
+Dryad Enchantress	4	ST	Unit	Bronze	3	0	Common	1944
+Dryad Fledgling	4	ST	Unit	Bronze	5	0	Common	1746
+Dryad Grovekeeper	4	ST	Unit	Bronze	4	0	Common	1722
+Dryad Matron	4	ST	Unit	Bronze	4	0	Rare	1679
+Dryad's Caress	4	ST	Special	Bronze	0	0	Common	1724
+Ducal Guard	4	NG	Unit	Bronze	5	0	Common	1422
+Dun Banner	4	NR	Unit	Bronze	4	0	Common	1114
+Dwarf Berserker	4	ST	Unit	Bronze	4	3	Common	1945
+Dwarven Agitator	4	ST	Unit	Bronze	5	0	Rare	1487
+Dwarven Mercenary	4	ST	Unit	Bronze	7	0	Common	1220
+Dwarven Skirmisher	4	ST	Unit	Bronze	1	0	Common	1214
+Eavesdrop	4	SY	Special	Bronze	0	0	Common	1906
+Elder Bear	4	NU	Unit	Bronze	5	0	Common	1278
+Elf and Onion Soup	4	NU	Special	Gold	0	0	Epic	1575
+Elven Scout	4	ST	Unit	Bronze	4	0	Common	1538
+Elven Scribe	4	ST	Unit	Bronze	4	0	Common	1443
+Elven Swordmaster	4	ST	Unit	Bronze	4	0	Rare	1593
+Elven Wardancer	4	ST	Unit	Bronze	4	0	Common	1222
+Emissary	4	NG	Unit	Bronze	1	0	Rare	1319
+Endrega Eggs	4	MO	Unit	Bronze	5	0	Common	1955
+Endrega Warrior	4	MO	Unit	Bronze	4	0	Rare	1953
+Epidemic	4	NU	Special	Bronze	0	0	Rare	1057
+Eternal Fire Disciple	4	SY	Unit	Bronze	3	0	Rare	1749
+Eternal Fire Inquisitor	4	SY	Unit	Bronze	4	0	Rare	1431
+Eternal Fire Priest	4	SY	Unit	Bronze	4	0	Rare	1434
+Eventide Plunder	4	SY	Special	Bronze	0	0	Rare	1891
+Failed Experiment	4	SY	Unit	Bronze	6	0	Rare	2333
+Fangs of the Empire	4	NG	Unit	Bronze	4	0	Common	1427
+Feast of Blood	4	MO	Special	Bronze	0	0	Common	1412
+Fence	4	SY	Unit	Bronze	3	0	Common	1889
+Field Medic	4	NR	Unit	Bronze	2	0	Common	1113
+Fiend	4	MO	Unit	Bronze	8	0	Rare	1039
+Fisstech	4	SY	Special	Bronze	0	0	Common	1734
+Fisstech Trafficker	4	SY	Unit	Bronze	3	0	Rare	1859
+Foglet	4	MO	Unit	Bronze	4	0	Rare	1158
+Forest Whisperer	4	ST	Unit	Bronze	4	0	Rare	1439
+Forktail	4	MO	Unit	Bronze	5	0	Common	1537
+Fortune Teller	4	NU	Unit	Bronze	5	0	Common	2253
+Garkain	4	MO	Unit	Bronze	4	0	Common	1661
+Golden Froth	4	NU	Special	Bronze	0	0	Rare	1640
+Griffin Witcher Ranger	4	NR	Unit	Bronze	1	0	Rare	2363
+Gutting Slash	4	SK	Special	Bronze	0	0	Rare	1270
+Half-Elf Hunter	4	ST	Unit	Bronze	3	0	Common	1622
+Halfling Safecracker	4	SY	Unit	Bronze	4	0	Rare	1880
+Hawker Healer	4	ST	Unit	Bronze	3	0	Common	1210
+Hawker Support	4	ST	Unit	Bronze	3	0	Common	1221
+Hermit	4	SK	Unit	Bronze	7	0	Common	1966
+Heymaey Herbalist	4	SK	Unit	Bronze	2	0	Common	1384
+Heymaey Skald	4	SK	Unit	Bronze	4	0	Common	1262
+Heymaey Spearmaiden	4	SK	Unit	Bronze	7	0	Common	1453
+Hideous Feast	4	MO	Special	Bronze	0	0	Rare	1182
+Hunting Pack	4	NG	Unit	Bronze	4	0	Rare	2020
+Hybrid	4	MO	Unit	Bronze	5	0	Common	2320
+Hysteria	4	SY	Special	Bronze	0	0	Rare	2057
+Ice Troll	4	MO	Unit	Bronze	5	2	Rare	1512
+Impenetrable Fog	4	NU	Special	Bronze	0	0	Rare	1054
+Impera Brigade	4	NG	Unit	Bronze	4	0	Rare	1312
+Imperial Diplomacy	4	NG	Special	Bronze	0	0	Rare	1320
+Infiltrator	4	NG	Unit	Bronze	4	0	Common	1423
+Inspirational Ballad	4	NU	Special	Bronze	0	0	Common	1491
+Iron Falcon Infantry	4	NU	Unit	Bronze	4	0	Rare	1948
+Iron Falcon Troubadour	4	NU	Unit	Bronze	4	0	Rare	1949
+Kaedweni Cavalry	4	NR	Unit	Bronze	5	0	Rare	1115
+Kaedweni Knight	4	NR	Unit	Bronze	5	0	Rare	1339
+Kerack Cutthroat	4	NR	Unit	Bronze	3	0	Common	2228
+Kerack Marine	4	NR	Unit	Bronze	4	0	Common	2227
+Kikimore Hatchling	4	MO	Unit	Bronze	4	1	Common	5570
+King Cobra	4	NU	Unit	Bronze	3	0	Common	2033
+Knight Challenger	4	NG	Unit	Bronze	6	0	Common	4064
+Line of Credit	4	SY	Special	Bronze	0	0	Common	1858
+Little Havfrue	4	SK	Unit	Bronze	6	0	Common	3385
+Lonely Champion	4	SY	Unit	Bronze	4	2	Rare	1812
+Lyrian Cavalry	4	NR	Unit	Bronze	5	0	Common	1559
+Lyrian Scytheman	4	NR	Unit	Bronze	5	0	Common	1481
+Mad Charge	4	NR	Special	Bronze	0	0	Rare	1739
+Maerolorn	4	MO	Unit	Bronze	5	0	Rare	1179
+Mage Assassin	4	NG	Unit	Bronze	1	0	Common	1830
+Mage Infiltrator	4	NG	Unit	Bronze	1	0	Common	2080
+Mahakam Ale	4	NU	Special	Bronze	0	0	Common	1499
+Mahakam Defender	4	ST	Unit	Bronze	4	0	Common	1215
+Mahakam Guard	4	ST	Unit	Bronze	3	0	Common	1226
+Mahakam Volunteers	4	ST	Unit	Bronze	4	0	Rare	1592
+Making a Bomb	4	ST	Special	Bronze	0	0	Common	2344
+Mangonel	4	NG	Unit	Bronze	4	0	Common	1322
+Mardroeme	4	SK	Special	Bronze	0	0	Common	1068
+Master of Disguise	4	NG	Unit	Bronze	4	0	Rare	1425
+Menagerie Keeper	4	NG	Unit	Bronze	3	0	Common	1426
+Miner	4	ST	Unit	Bronze	5	0	Common	1943
+Musicians of Blaviken	4	NU	Unit	Gold	1	0	Epic	1700
+Mutant	4	SY	Unit	Bronze	4	0	Common	1967
+Mutant Killer	4	SY	Unit	Bronze	4	0	Common	1435
+Mutants Maker	4	SY	Unit	Bronze	4	0	Common	2204
+Naglfar Taskmaster	4	MO	Unit	Bronze	5	0	Common	2194
+Naiad Pondkeeper	4	ST	Unit	Bronze	4	0	Rare	4071
+Natural Selection	4	MO	Special	Bronze	0	0	Common	1954
+Nekker	4	MO	Unit	Bronze	1	0	Rare	1162
+Nekker Warrior	4	MO	Unit	Bronze	7	0	Common	1148
+Nightwraith	4	MO	Unit	Bronze	4	0	Common	1413
+Noonwraith	4	MO	Unit	Bronze	7	0	Common	1414
+Oakcritters	4	ST	Unit	Bronze	3	0	Common	2214
+Obsidian Mirror	4	NG	Special	Bronze	0	0	Rare	3939
+Ofiri Merchant	4	NU	Unit	Bronze	4	0	Common	2034
+Ointment	4	NG	Special	Bronze	0	0	Common	1585
+Orchard Mantrap	4	MO	Unit	Bronze	3	0	Common	3812
+Oxenfurt Naturalist	4	SY	Unit	Bronze	3	0	Rare	1744
+Oxenfurt Scholar	4	NU	Unit	Bronze	2	0	Rare	1773
+Pact	4	NU	Special	Bronze	0	0	Rare	2249
+Panther	4	ST	Unit	Bronze	3	0	Common	1444
+Passiflora Peaches	4	SY	Unit	Bronze	4	0	Common	2024
+Payroll Specialist	4	SY	Unit	Bronze	5	0	Common	2023
+Pearl Diver	4	SY	Unit	Bronze	4	0	Common	3816
+Peasant Militia	4	NU	Unit	Bronze	4	0	Common	1631
+Pellar	4	NU	Unit	Bronze	4	0	Rare	1771
+Phooca	4	MO	Unit	Bronze	3	1	Rare	2321
+Plumard	4	MO	Unit	Bronze	5	0	Common	1660
+Poor Fucking Infantry	4	NR	Unit	Bronze	4	0	Common	1101
+Practice Makes Perfect	4	NR	Special	Bronze	0	0	Rare	3367
+Pyrotechnician	4	ST	Unit	Bronze	4	2	Common	1440
+Radovid's Royal Guards	4	NR	Unit	Bronze	4	0	Rare	1817
+Recruit	4	NG	Unit	Bronze	5	0	Common	1608
+Red Haze	4	NU	Special	Bronze	0	0	Common	1690
+Redanian Agent	4	NR	Unit	Bronze	5	0	Common	5566
+Redanian Elite	4	NR	Unit	Bronze	1	3	Common	1120
+Redanian Knight	4	NR	Unit	Bronze	2	2	Common	1107
+Renegade Mage	4	SY	Unit	Bronze	4	0	Rare	1908
+Salamandra Lackey	4	SY	Unit	Bronze	4	0	Common	2330
+Samum	4	NU	Special	Bronze	0	0	Common	1691
+Savage Bear	4	SK	Unit	Bronze	4	0	Common	1249
+Savvy Huckster	4	SY	Unit	Bronze	4	0	Common	3398
+Scapegoat	4	SY	Unit	Bronze	1	0	Common	3375
+Scoia'tael Neophyte	4	ST	Unit	Bronze	2	0	Rare	1227
+Scout	4	NU	Unit	Bronze	4	0	Common	1067
+Sea Jackal	4	SY	Unit	Bronze	4	0	Common	1755
+Selective Mutation	4	NU	Special	Gold	0	0	Epic	2370
+Sewer Raiders	4	SY	Unit	Bronze	4	0	Rare	1892
+Shakedown	4	SY	Special	Bronze	0	0	Common	1878
+Siege Ladder	4	NR	Unit	Bronze	4	0	Rare	1981
+Siege Support	4	NR	Unit	Bronze	4	0	Common	1108
+Siege Tower	4	NR	Unit	Bronze	3	0	Rare	1099
+Slander	4	SY	Special	Bronze	0	0	Common	1899
+Slave Hunter	4	NG	Unit	Bronze	4	0	Common	1529
+Slave Infantry	4	NG	Unit	Bronze	5	0	Common	1530
+Slyzard	4	MO	Unit	Bronze	4	0	Rare	1534
+Smoke Them Out!	4	NR	Special	Bronze	0	0	Rare	2225
+Smuggle	4	SY	Special	Bronze	0	0	Rare	2201
+Spores	4	NU	Special	Bronze	0	0	Common	1069
+Squire	4	NR	Unit	Bronze	4	0	Common	3808
+Squirrel	4	NU	Unit	Bronze	4	0	Rare	2251
+Standard Bearer	4	NG	Unit	Bronze	5	0	Common	1488
+Strays of Spalla	4	NU	Unit	Bronze	4	0	Rare	1519
+Street Urchins	4	SY	Unit	Bronze	2	0	Rare	2022
+Svalblod Butcher	4	SK	Unit	Bronze	5	0	Common	1254
+Svalblod Cultist	4	SK	Unit	Bronze	6	0	Rare	1774
+Svalblod Fanatic	4	SK	Unit	Bronze	4	0	Common	1673
+Svalblod Ravager	4	SK	Unit	Bronze	4	0	Common	1253
+Swallow	4	NU	Special	Bronze	0	0	Common	1059
+Swindle	4	SY	Special	Bronze	0	0	Common	1876
+Target Practice	4	NR	Special	Bronze	0	0	Common	2364
+Tax Collector	4	SY	Unit	Bronze	4	0	Rare	1857
+Tears of Siren	4	SK	Special	Bronze	0	0	Common	2066
+Teleportation	4	NU	Special	Bronze	0	0	Common	3350
+Tempering	4	ST	Special	Bronze	0	0	Rare	1942
+Temple Guard	4	SY NR	Unit	Bronze	3	0	Common	1743
+Terror Crew Axe-wielder	4	SK	Unit	Bronze	4	2	Common	1964
+Terror Crew Plunderer	4	SK	Unit	Bronze	3	1	Rare	1962
+Thanedd Turncoat	4	NG	Unit	Bronze	5	0	Common	3359
+Thaw	4	NU	Special	Bronze	0	0	Rare	1678
+Tidecloak Ransackers	4	SY	Unit	Bronze	3	0	Rare	1890
+Torrential Rain	4	NU	Special	Bronze	0	0	Rare	1061
+Tourney Joust	4	NG	Special	Bronze	0	0	Common	1424
+Toussaintois Knight-Errant	4	NG	Unit	Bronze	3	0	Rare	1428
+Trained Hawk	4	ST	Unit	Bronze	4	0	Common	2018
+Trapmaker	4	ST	Unit	Bronze	2	0	Common	5598
+Trickster	4	ST	Unit	Bronze	4	0	Common	5562
+Tridam Infantry	4	NR	Unit	Bronze	5	0	Common	1459
+Tuirseach Axeman	4	SK	Unit	Bronze	4	0	Rare	1266
+Tuirseach Bearmaster	4	SK	Unit	Bronze	4	0	Rare	1449
+Tuirseach Invader	4	SK	Unit	Bronze	5	0	Rare	2241
+Tuirseach Skirmisher	4	SK	Unit	Bronze	3	0	Common	1267
+Undying Thirst	4	NU	Special	Bronze	0	0	Common	1656
+Van Moorlehem Hunter	4	NG	Unit	Bronze	3	1	Rare	2019
+Van Moorlehem Servant	4	NG	Unit	Bronze	3	0	Common	1979
+Vernossiel's Commando	4	ST	Unit	Bronze	4	0	Rare	2015
+Vial of Forbidden Knowledge	4	NU	Artifact	Gold	0	0	Epic	3821
+Vicovaro Novice	4	NG	Unit	Bronze	5	0	Rare	1124
+Vigilantes	4	SY	Unit	Bronze	5	0	Common	2059
+Viper Witcher Adept	4	NG	Unit	Bronze	4	0	Common	2311
+Vran Warrior	4	MO	Unit	Bronze	4	1	Common	1165
+Vrihedd Brigade	4	ST	Unit	Bronze	4	0	Rare	1211
+Vrihedd Dragoon	4	ST	Unit	Bronze	4	0	Common	1200
+Vrihedd Officer	4	ST	Unit	Bronze	4	0	Common	1212
+Vrihedd Saboteur	4	ST	Unit	Bronze	4	0	Rare	2016
+Vrihedd Sappers	4	ST	Unit	Bronze	5	0	Rare	1216
+Wagenburg	4	NU	Unit	Bronze	4	3	Rare	1552
+Watcher of the Valley	4	ST	Unit	Bronze	5	0	Common	3388
+Waylay	4	ST	Special	Bronze	0	0	Rare	1217
+Werewolf	4	MO	Unit	Bronze	4	0	Common	1402
+Whale Harpooner	4	SK	Unit	Bronze	2	0	Common	1493
+Wild Hunt Hound	4	MO	Unit	Bronze	4	0	Common	1175
+Wild Hunt Navigator	4	MO	Unit	Bronze	3	0	Common	1334
+Wild Hunt Rider	4	MO	Unit	Bronze	4	0	Rare	1168
+Wild Hunt Warrior	4	MO	Unit	Bronze	3	0	Common	1166
+Winch	4	NR	Special	Bronze	0	0	Rare	1627
+Witch Hunter	4	SY	Unit	Bronze	5	0	Rare	1437
+Wolf Pack	4	NU	Unit	Bronze	1	0	Common	1176
+Wretched Addict	4	SY	Unit	Bronze	4	0	Common	1855
+Wyvern Scale Shield	4	NU	Special	Bronze	0	0	Rare	1588
+Aen Seidhe Saber	0	ST	Strategem	Gold	0	0	Legendary	1987
+Basilisk Venom	0	NU	Strategem	Gold	0	0	Legendary	2035
+Ceremonial Dagger	0	NU	Strategem	Gold	0	0	Legendary	2039
+Collar	0	NG	Strategem	Gold	0	0	Legendary	1991
+Crystal Skull	0	NU	Strategem	Gold	0	0	Legendary	2036
+Cursed Scroll	0	NU	Strategem	Gold	0	0	Legendary	2038
+Enchanted Armor	0	NU	Strategem	Gold	0	0	Legendary	2037
+Engineering Solution	0	NR	Strategem	Gold	0	0	Legendary	1998
+Magic Lamp	0	NU	Strategem	Gold	0	0	Legendary	2040
+Mask of Uroboros	0	SK	Strategem	Gold	0	0	Legendary	1983
+Tactical Advantage	0	NU	Strategem	Gold	0	0	Legendary	1006
+Tiger's Eye	0	SY	Strategem	Gold	0	0	Legendary	1994
+Urn of Shadows	0	MO	Strategem	Gold	0	0	Legendary	2006
